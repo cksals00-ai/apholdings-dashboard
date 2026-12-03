@@ -5,8 +5,14 @@
 GitHub Actions 에서 매일 실행된다. 표준 라이브러리만 쓴다 (pip 설치 없음).
 
 필요한 시크릿 (Settings → Secrets and variables → Actions)
-  IG_TOKEN               인스타그램 장기 액세스 토큰
   SUPABASE_SERVICE_KEY   Supabase service_role 키
+  IG_TOKEN               (선택) 예비 토큰. 평소에는 쓰지 않는다
+
+토큰 (2026-12-02 변경)
+  · 메타 토큰은 Supabase private.integration_secrets 의 meta_graph_token 한 곳에서만 관리한다.
+    service_role 전용 RPC public.get_integration_secret 로 읽는다. 실패할 때만 IG_TOKEN 을 쓴다.
+  · EAA 로 시작하는 토큰(Facebook 시스템 사용자 토큰)은 graph.facebook.com 에서
+    인스타 비즈니스 계정 ID(IG_USER_ID)로 부르고, 그 밖의 토큰은 graph.instagram.com 의 me 로 부른다.
 
 원칙
   · 조회 실패를 0 으로 메우지 않는다. 실패는 실패로 남기고 종료 코드를 올린다
@@ -15,13 +21,41 @@ GitHub Actions 에서 매일 실행된다. 표준 라이브러리만 쓴다 (pip
 """
 import os, sys, json, time, urllib.request, urllib.parse, urllib.error, datetime
 
-IG_TOKEN   = os.environ["IG_TOKEN"]
 SB_URL     = os.environ.get("SUPABASE_URL", "https://cgijpcimixaregbpvqbf.supabase.co").rstrip("/")
 SB_KEY     = os.environ["SUPABASE_SERVICE_KEY"]
 CHANNEL_ID = os.environ.get("IG_CHANNEL_ID", "23ff8bd5-67ab-4c8d-9ef1-b164ef0f3795")
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841441979512301")
+UTC        = datetime.timezone.utc
 
-GRAPH = "https://graph.instagram.com/v23.0"
-UTC   = datetime.timezone.utc
+
+def load_token():
+    """Supabase 의 meta_graph_token 을 먼저 쓰고, 실패하면 IG_TOKEN 시크릿으로 물러난다."""
+    try:
+        req = urllib.request.Request(
+            f"{SB_URL}/rest/v1/rpc/get_integration_secret",
+            data=json.dumps({"p_name": "meta_graph_token"}).encode(), method="POST")
+        req.add_header("apikey", SB_KEY)
+        req.add_header("Authorization", f"Bearer {SB_KEY}")
+        req.add_header("Content-Type", "application/json")
+        with urllib.request.urlopen(req, timeout=30) as r:
+            tok = json.loads(r.read())
+        if isinstance(tok, str) and tok.strip():
+            print("토큰 출처: Supabase meta_graph_token")
+            return tok.strip()
+    except Exception as e:
+        sys.stderr.write(f"Supabase 토큰 조회 실패({type(e).__name__}) — IG_TOKEN 으로 물러난다.\n")
+    tok = os.environ.get("IG_TOKEN", "").strip()
+    if not tok:
+        raise SystemExit("토큰 없음 — Supabase meta_graph_token 과 IG_TOKEN 둘 다 비어 있다.")
+    print("토큰 출처: IG_TOKEN 시크릿")
+    return tok
+
+
+IG_TOKEN = load_token()
+if IG_TOKEN.startswith("EAA"):
+    GRAPH, ME = "https://graph.facebook.com/v23.0", IG_USER_ID
+else:
+    GRAPH, ME = "https://graph.instagram.com/v23.0", "me"
 
 
 def ig(path, **params):
@@ -57,7 +91,7 @@ def sb(method, path, body=None, **params):
 
 def fetch_media(limit_total=200):
     out = []
-    d = ig("me/media",
+    d = ig(f"{ME}/media",
            fields="id,timestamp,media_type,media_product_type,permalink,caption",
            limit=50)
     out += d.get("data", [])
@@ -86,7 +120,7 @@ def account_snapshot():
     since = until - 29 * 86400
     out = {}
     try:
-        me = ig("me", fields="followers_count,media_count")
+        me = ig(ME, fields="followers_count,media_count")
         out["followers"] = me.get("followers_count")
     except urllib.error.HTTPError:
         pass
@@ -94,13 +128,13 @@ def account_snapshot():
                         ("accounts_engaged", "accounts_engaged"),
                         ("total_interactions", "total_interactions")):
         try:
-            d = ig("me/insights", metric=metric, period="day",
+            d = ig(f"{ME}/insights", metric=metric, period="day",
                    metric_type="total_value", since=since, until=until)
             out[key] = d["data"][0]["total_value"]["value"]
         except Exception:
             out[key] = None
     try:
-        d = ig("me/insights", metric="reach", period="day", metric_type="total_value",
+        d = ig(f"{ME}/insights", metric="reach", period="day", metric_type="total_value",
                breakdown="follow_type", since=since, until=until)
         for b in d["data"][0]["total_value"].get("breakdowns", []):
             for r in b.get("results", []):
