@@ -1,0 +1,11 @@
+{
+  "product": "TalkReady Mac",
+  "status": "preparing",
+  "version": "1.0(7)",
+  "minimumMacOS": "26.0",
+  "architecture": "arm64",
+  "url": null,
+  "sha256": null,
+  "developerIDVerified": false,
+  "notarizationAccepted": false
+}

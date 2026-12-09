@@ -310,3 +310,7 @@ import apply_google_release_links
 # Preserve verified free-app installation links.
 from apply_free_app_promo import apply as _free_app_promo_apply
 _free_app_promo_apply()
+
+# Preserve the verified Mac download page independently from mobile store releases.
+from apply_talkready import apply as _talkready_apply
+_talkready_apply()
