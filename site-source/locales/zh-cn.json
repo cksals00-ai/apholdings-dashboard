@@ -2015,29 +2015,130 @@
     {
      "id": "video",
      "label": "04 · 应用之外",
-     "title": "四兄妹主讲的\n韩文视频课程。",
+     "title": "Seven Korean adventures with four tiger friends",
      "soft": true,
-     "desc": "从元音 ㅏ 到收音，由四兄妹主持的各集内容。英语讲解，韩语字幕。第 1 集《元音 ㅏ》已上线——打开应用之前，先来认识韩文。",
+     "desc": "Watch ㅏ → ㅑ → ㅓ → ㅕ → ㅗ → ㅛ → ㅜ in order, or start with the latest umbrella mystery.",
      "blocks": [
       {
-       "type": "media",
-       "src": "/media/cubs/yt_ep1_thumb.jpg",
-       "alt": "EP1 · 元音 ㅏ——YouTube 节目海报"
+       "type": "actions",
+       "items": [
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "Latest story · The Missing Umbrella",
+         "primary"
+        ],
+        [
+         "https://edu.apholdings.kr/en/episodes/",
+         "All stories, quizzes and Shorts",
+         "button"
+        ]
+       ]
+      },
+      {
+       "type": "grid2",
+       "items": [
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/MTJwpWDPedc/hqdefault.jpg",
+         "alt": "ㅏ · Ice Cream Adventure",
+         "caption": "ㅏ · Ice Cream Adventure · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/viRGJL0LBSg/hqdefault.jpg",
+         "alt": "ㅑ · Treasure Hunt",
+         "caption": "ㅑ · Treasure Hunt · 5:24"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/iBCa2N4xGjQ/hqdefault.jpg",
+         "alt": "ㅓ · The Ice Cream Clue",
+         "caption": "ㅓ · The Ice Cream Clue · 5:23"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/1ygR1Q2pX0U/hqdefault.jpg",
+         "alt": "ㅕ · Find the Fox Kite",
+         "caption": "ㅕ · Find the Fox Kite · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/t9u3bLTQmsA/hqdefault.jpg",
+         "alt": "ㅗ · The Duck by the Pond",
+         "caption": "ㅗ · The Duck by the Pond · 5:35"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/dMVFRQCBiUg/hqdefault.jpg",
+         "alt": "ㅛ · Picnic Cooking Adventure",
+         "caption": "ㅛ · Picnic Cooking Adventure · 5:17"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/r6k5ZsX0iHA/hqdefault.jpg",
+         "alt": "ㅜ · The Missing Umbrella",
+         "caption": "ㅜ · The Missing Umbrella · 5:19"
+        }
+       ]
       },
       {
        "type": "actions",
        "items": [
         [
-         "https://youtu.be/vpZ7JeHaz6I",
-         "在 YouTube 观看 EP1",
-         "primary"
+         "https://www.youtube.com/watch?v=MTJwpWDPedc",
+         "ㅏ · Ice Cream Adventure",
+         "link"
         ],
         [
-         "https://www.youtube.com/@hangeulcubs",
-         "频道 @hangeulcubs",
+         "https://www.youtube.com/watch?v=viRGJL0LBSg",
+         "ㅑ · Treasure Hunt",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=iBCa2N4xGjQ",
+         "ㅓ · The Ice Cream Clue",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=1ygR1Q2pX0U",
+         "ㅕ · Find the Fox Kite",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=t9u3bLTQmsA",
+         "ㅗ · The Duck by the Pond",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=dMVFRQCBiUg",
+         "ㅛ · Picnic Cooking Adventure",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "ㅜ · The Missing Umbrella",
          "link"
         ]
        ]
+      },
+      {
+       "type": "actions",
+       "items": [
+        [
+         "https://youtube.com/shorts/rboClT_m9KM",
+         "New Short · Find the umbrella",
+         "button"
+        ],
+        [
+         "https://www.youtube.com/@hangeulcubs",
+         "YouTube @hangeulcubs",
+         "link"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Seven full stories verified public on 11 December 2026. Private earlier lessons are excluded."
       }
      ]
     },

@@ -2015,29 +2015,130 @@
     {
      "id": "video",
      "label": "04 · Beyond the app",
-     "title": "Hangeul lessons on video\nwith the four siblings.",
+     "title": "Seven Korean adventures with four tiger friends",
      "soft": true,
-     "desc": "From the vowel ㅏ to final consonants, episodes hosted by the four siblings. English narration, Korean subtitles. EP1, “The vowel ㅏ”, is out — meet Hangeul before opening the app.",
+     "desc": "Watch ㅏ → ㅑ → ㅓ → ㅕ → ㅗ → ㅛ → ㅜ in order, or start with the latest umbrella mystery.",
      "blocks": [
       {
-       "type": "media",
-       "src": "/media/cubs/yt_ep1_thumb.jpg",
-       "alt": "EP1 · vowel ㅏ — YouTube episode poster"
+       "type": "actions",
+       "items": [
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "Latest story · The Missing Umbrella",
+         "primary"
+        ],
+        [
+         "https://edu.apholdings.kr/en/episodes/",
+         "All stories, quizzes and Shorts",
+         "button"
+        ]
+       ]
+      },
+      {
+       "type": "grid2",
+       "items": [
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/MTJwpWDPedc/hqdefault.jpg",
+         "alt": "ㅏ · Ice Cream Adventure",
+         "caption": "ㅏ · Ice Cream Adventure · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/viRGJL0LBSg/hqdefault.jpg",
+         "alt": "ㅑ · Treasure Hunt",
+         "caption": "ㅑ · Treasure Hunt · 5:24"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/iBCa2N4xGjQ/hqdefault.jpg",
+         "alt": "ㅓ · The Ice Cream Clue",
+         "caption": "ㅓ · The Ice Cream Clue · 5:23"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/1ygR1Q2pX0U/hqdefault.jpg",
+         "alt": "ㅕ · Find the Fox Kite",
+         "caption": "ㅕ · Find the Fox Kite · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/t9u3bLTQmsA/hqdefault.jpg",
+         "alt": "ㅗ · The Duck by the Pond",
+         "caption": "ㅗ · The Duck by the Pond · 5:35"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/dMVFRQCBiUg/hqdefault.jpg",
+         "alt": "ㅛ · Picnic Cooking Adventure",
+         "caption": "ㅛ · Picnic Cooking Adventure · 5:17"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/r6k5ZsX0iHA/hqdefault.jpg",
+         "alt": "ㅜ · The Missing Umbrella",
+         "caption": "ㅜ · The Missing Umbrella · 5:19"
+        }
+       ]
       },
       {
        "type": "actions",
        "items": [
         [
-         "https://youtu.be/vpZ7JeHaz6I",
-         "Watch EP1 on YouTube",
-         "primary"
+         "https://www.youtube.com/watch?v=MTJwpWDPedc",
+         "ㅏ · Ice Cream Adventure",
+         "link"
         ],
         [
-         "https://www.youtube.com/@hangeulcubs",
-         "Channel @hangeulcubs",
+         "https://www.youtube.com/watch?v=viRGJL0LBSg",
+         "ㅑ · Treasure Hunt",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=iBCa2N4xGjQ",
+         "ㅓ · The Ice Cream Clue",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=1ygR1Q2pX0U",
+         "ㅕ · Find the Fox Kite",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=t9u3bLTQmsA",
+         "ㅗ · The Duck by the Pond",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=dMVFRQCBiUg",
+         "ㅛ · Picnic Cooking Adventure",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "ㅜ · The Missing Umbrella",
          "link"
         ]
        ]
+      },
+      {
+       "type": "actions",
+       "items": [
+        [
+         "https://youtube.com/shorts/rboClT_m9KM",
+         "New Short · Find the umbrella",
+         "button"
+        ],
+        [
+         "https://www.youtube.com/@hangeulcubs",
+         "YouTube @hangeulcubs",
+         "link"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "Seven full stories verified public on 11 December 2026. Private earlier lessons are excluded."
       }
      ]
     },

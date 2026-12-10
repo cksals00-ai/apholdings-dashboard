@@ -2308,29 +2308,130 @@
     {
      "id": "video",
      "label": "04 · 앱 밖으로",
-     "title": "4남매의\n한글 교육 영상.",
+     "title": "4남매와 보는 한글 모험 7편",
      "soft": true,
-     "desc": "모음 ㅏ부터 받침까지, 4남매가 진행하는 에피소드.\n영어 내레이션, 한국어 자막.\nEP1 「모음 ㅏ」 공개 — 앱을 열기 전에 먼저 만나는 한글.",
+     "desc": "ㅏ → ㅑ → ㅓ → ㅕ → ㅗ → ㅛ → ㅜ. 처음 이야기부터 순서대로 보거나 최신 우산 찾기 이야기로 시작하세요.",
      "blocks": [
       {
-       "type": "media",
-       "src": "/media/cubs/yt_ep1_thumb.jpg",
-       "alt": "EP1 · 모음 ㅏ — 유튜브 에피소드 포스터"
+       "type": "actions",
+       "items": [
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "최신 본편 · 사라진 우산",
+         "primary"
+        ],
+        [
+         "https://edu.apholdings.kr/ko/episodes/",
+         "전체 본편·퀴즈·쇼츠",
+         "button"
+        ]
+       ]
+      },
+      {
+       "type": "grid2",
+       "items": [
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/MTJwpWDPedc/hqdefault.jpg",
+         "alt": "ㅏ · 아이스크림 모험",
+         "caption": "ㅏ · 아이스크림 모험 · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/viRGJL0LBSg/hqdefault.jpg",
+         "alt": "ㅑ · 그림 뒷면의 보물지도",
+         "caption": "ㅑ · 그림 뒷면의 보물지도 · 5:24"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/iBCa2N4xGjQ/hqdefault.jpg",
+         "alt": "ㅓ · 아이스크림 단서",
+         "caption": "ㅓ · 아이스크림 단서 · 5:23"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/1ygR1Q2pX0U/hqdefault.jpg",
+         "alt": "ㅕ · 여우 연을 찾아요",
+         "caption": "ㅕ · 여우 연을 찾아요 · 5:21"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/t9u3bLTQmsA/hqdefault.jpg",
+         "alt": "ㅗ · 연못가의 오리",
+         "caption": "ㅗ · 연못가의 오리 · 5:35"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/dMVFRQCBiUg/hqdefault.jpg",
+         "alt": "ㅛ · 소풍 요리 모험",
+         "caption": "ㅛ · 소풍 요리 모험 · 5:17"
+        },
+        {
+         "type": "media",
+         "src": "https://i.ytimg.com/vi/r6k5ZsX0iHA/hqdefault.jpg",
+         "alt": "ㅜ · 사라진 우산",
+         "caption": "ㅜ · 사라진 우산 · 5:19"
+        }
+       ]
       },
       {
        "type": "actions",
        "items": [
         [
-         "https://youtu.be/vpZ7JeHaz6I",
-         "YouTube에서 EP1 보기",
-         "primary"
+         "https://www.youtube.com/watch?v=MTJwpWDPedc",
+         "ㅏ · 아이스크림 모험",
+         "link"
         ],
         [
-         "https://www.youtube.com/@hangeulcubs",
-         "채널 @hangeulcubs",
+         "https://www.youtube.com/watch?v=viRGJL0LBSg",
+         "ㅑ · 그림 뒷면의 보물지도",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=iBCa2N4xGjQ",
+         "ㅓ · 아이스크림 단서",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=1ygR1Q2pX0U",
+         "ㅕ · 여우 연을 찾아요",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=t9u3bLTQmsA",
+         "ㅗ · 연못가의 오리",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=dMVFRQCBiUg",
+         "ㅛ · 소풍 요리 모험",
+         "link"
+        ],
+        [
+         "https://www.youtube.com/watch?v=r6k5ZsX0iHA",
+         "ㅜ · 사라진 우산",
          "link"
         ]
        ]
+      },
+      {
+       "type": "actions",
+       "items": [
+        [
+         "https://youtube.com/shorts/rboClT_m9KM",
+         "새 쇼츠 · 우산을 찾아요",
+         "button"
+        ],
+        [
+         "https://www.youtube.com/@hangeulcubs",
+         "YouTube @hangeulcubs",
+         "link"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "text": "본편 7편은 공개 상태 확인 완료 · 2026.12.11. 비공개 이전 레슨은 목록에서 제외했습니다."
       }
      ]
     },
