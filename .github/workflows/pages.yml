@@ -39,7 +39,7 @@ jobs:
       group: ap-holdings-pages
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 27
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -64,4 +64,6 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
         with:
+          # The existing site includes a large newsletter archive.
+          timeout: 1200000
           artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
