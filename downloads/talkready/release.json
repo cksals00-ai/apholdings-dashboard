@@ -1,11 +1,11 @@
 {
   "product": "TalkReady Mac",
   "status": "available",
-  "version": "1.0(9)",
+  "version": "1.0(10)",
   "minimumMacOS": "26.0",
   "architecture": "arm64",
-  "url": "/downloads/talkready/TalkReady-Mac-1.0-build9.pkg",
-  "sha256": "bb9fb209daa681eb00694d86f17243788044865c03a1754019f6b0794b02d4bd",
+  "url": "/downloads/talkready/TalkReady-Mac-1.0-build10.pkg",
+  "sha256": "649df5f639953e391b4cc17397581f90755b2cdd7907951748076f8669a95a9a",
   "developerIDVerified": true,
   "notarizationAccepted": true,
   "format": "pkg"
