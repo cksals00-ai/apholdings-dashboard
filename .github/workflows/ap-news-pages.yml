@@ -41,6 +41,11 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           mkdir .pages-site
           git archive HEAD | tar -x -C .pages-site
+      - name: Shrink packaged site under the Pages size limit
+        run: |
+          command -v gs || sudo apt-get install -y -q ghostscript || (sudo apt-get update -q && sudo apt-get install -y -q ghostscript)
+          python3 -m pip install --quiet --break-system-packages pillow
+          python3 scripts/pages_slim.py .pages-site
       - uses: actions/upload-pages-artifact@v5
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
