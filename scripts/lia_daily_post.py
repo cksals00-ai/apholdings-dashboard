@@ -80,7 +80,8 @@ def main():
         print("큐 소진 — 올릴 편 없음. 새 편 제작 필요"); return 1
     print("게시:", it["id"], "·", it.get("ko", ""))
     c = call(ME + "/media", data={"media_type": "REELS", "video_url": it["video_url"],
-                                "caption": it["caption"], "share_to_feed": "true"})
+                                "caption": it["caption"], "share_to_feed": "true",
+                                "is_ai_generated": "true"})   # 2026-12-16 대표 결정: 리아 인스타는 항상 AI 표시
     for _ in range(50):
         s = call(c["id"], fields="status_code")["status_code"]
         if s == "FINISHED": break
