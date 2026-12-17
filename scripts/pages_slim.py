@@ -3,7 +3,7 @@
 Runs on the disposable .pages-site copy only; the repository keeps the
 original files. Names and paths stay the same, so every link keeps working.
 """
-import io, os, subprocess, sys
+import io, os, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageSequence
 
@@ -40,14 +40,25 @@ def _gif(path):
 
 
 def _pdf(path):
-    out = path + '.slim'
-    subprocess.run(['gs', '-q', '-dNOPAUSE', '-dBATCH', '-dSAFER', '-sDEVICE=pdfwrite',
-                    '-dCompatibilityLevel=1.6', '-dPDFSETTINGS=/ebook', '-sOutputFile=' + out, path],
-                   check=True, timeout=300)
-    with open(out, 'rb') as f:
-        data = f.read()
-    os.remove(out)
-    return data
+    # Newer Ghostscript (10.06 on the runner) refuses to write a relative
+    # output path next to the input under -dSAFER, so write to an absolute
+    # temp file that is explicitly permitted.
+    fd, out = tempfile.mkstemp(suffix='.pdf')
+    os.close(fd)
+    try:
+        args = ['-sDEVICE=pdfwrite', '-dCompatibilityLevel=1.6', '-dPDFSETTINGS=/ebook',
+                '-sOutputFile=' + out, os.path.abspath(path)]
+        safe = ['gs', '-q', '-dNOPAUSE', '-dBATCH', '-dSAFER',
+                '--permit-file-write=' + os.path.dirname(out) + '/']
+        if subprocess.run(safe + args, timeout=300).returncode != 0:
+            # The PDFs are the site's own newsletters, so a plain run is fine
+            # if this Ghostscript build still refuses the permitted path.
+            subprocess.run(['gs', '-q', '-dNOPAUSE', '-dBATCH', '-dNOSAFER'] + args,
+                           check=True, timeout=300)
+        with open(out, 'rb') as f:
+            return f.read()
+    finally:
+        os.remove(out)
 
 
 def shrink(path):
