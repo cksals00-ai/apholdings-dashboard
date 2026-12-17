@@ -66,10 +66,17 @@ for l in ['ko','en']:
  ir=(ROOT/f'{l}/ir/index.html').read_text()
  for name in ['PUBLIC','INVESTOR SHARE','NDA / DATA ROOM','Working Proof','Request','mailto:','FOUNDER-PROVIDED']:
   if name not in ir:errors.append(f'{l}/ir: missing {name}')
+# 2026-12-18 (apply_seo_v2): only the core pages in vi/ja/zh-cn/fr are open to search
+# (home, about, edu, entertainment, Hangeul Cubs, LIA). Everything else, AP News included,
+# stays noindex until a native speaker has reviewed it.
+OPEN_CORE={'index.html','about/index.html','edu/index.html','entertainment/index.html','products/cubs/index.html','products/lia/index.html'}
 for l in ['vi','ja','zh-cn','fr']:
- p=pages[l+'/index.html']
- if p.meta.get('robots')!='noindex,follow':errors.append(f'{l}: unreviewed content indexable')
- if 'hreflang="'+l+'"' in (ROOT/'en/index.html').read_text():errors.append(f'{l}: premature hreflang')
+ for name,p in pages.items():
+  if not name.startswith(l+'/'):continue
+  rel=name[len(l)+1:]
+  if rel in OPEN_CORE:
+   if p.meta.get('robots')!='index,follow':errors.append(f'{name}: core page not indexable')
+  elif p.meta.get('robots')!='noindex,follow':errors.append(f'{name}: unreviewed content indexable')
 for name in files:
  if name.endswith('.html'):
   s=(ROOT/name).read_text()

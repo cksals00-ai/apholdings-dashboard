@@ -318,3 +318,7 @@ _talkready_apply()
 # SEO quick fixes: share images, search-word titles, home alt text, news sitemap catch-up.
 from apply_seo_v1 import apply as _seo_v1_apply
 _seo_v1_apply()
+
+# SEO v2: open core vi/ja/zh-cn/fr pages, hreflang for six languages, company and app structured data.
+from apply_seo_v2 import apply as _seo_v2_apply
+_seo_v2_apply()
