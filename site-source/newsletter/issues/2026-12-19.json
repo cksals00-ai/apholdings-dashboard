@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "number": 69,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "응답을 보여주는 화면과 판단을 검증하는 방법",
+  "intro": "답변에 맞춰 조합하는 화면에서 이미지 영역 표시, 요청 분류, 협업 학습과 외부 평가까지 살펴봅니다.",
+  "edition_note": "원문 표기일 기준 전날 발표 1건과 72시간 이내 발표 4건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-19 04:10 KST.",
+  "takeaway": "AP 교육과 웹 실습에서는 화면에서 정보를 찾는 속도, 모델 판단의 근거, 사람이 수정할 수 있는 지점을 과제마다 확인해 볼 수 있습니다. Lia Select의 상품 사진에는 현지 카탈로그 사례로 별도 평가를 제안합니다.",
+  "source_checked_at": "2026-12-19T04:10:05.609384+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-19-hero.gif",
+    "poster": "/img/newsletter/2026-12-19-hero.png",
+    "alt": "갈라지는 경로를 손으로 고르는 가상 편집 장면",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "title": "ChatGPT 응답에 맞춰 바뀌는 화면",
+      "summary": "OpenAI는 답변마다 필요한 구성 요소를 조합하는 화면의 설계를 공개했습니다.",
+      "fact": "OpenAI는 12월 18일 ChatGPT의 Intelligent UI 구현을 설명했습니다. 모델이 정해진 구성 요소를 조합하면 서버가 이를 변환하고, 각 기기의 실행 환경이 화면과 사용자 동작을 처리합니다. 모바일에서는 플랫폼 기본 화면 요소로 표시합니다. 공개된 내용은 ChatGPT 내부 구현 사례입니다.",
+      "insight": "AP 웹 실습에는 한 가지 가상 데이터를 표와 비교 카드로 각각 보여주고, 작은 화면에서 필요한 정보를 얼마나 빨리 찾는지 비교하는 과제를 제안합니다.",
+      "action": "작은 화면에서 표, 버튼, 키보드 이동과 출처 링크를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-19-story-1.png",
+        "alt": "구성 요소가 펼쳐지는 가상의 편집 장면",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Allen Institute for AI",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Molmo 3, 이미지의 점과 영역을 반환",
+      "summary": "Ai2가 이미지 속 위치와 영역을 vLLM에서 다루는 구현을 설명했습니다.",
+      "fact": "Ai2는 12월 17일 시각 언어 모델 Molmo 3의 위치 지정과 영역 분할 기능을 vLLM에 연결한 방식을 공개했습니다. 모델은 이미지의 점이나 마스크를 생성하고, 후처리로 이를 원본 이미지에 맞는 좌표와 크기로 바꿉니다. 입력에도 점이나 마스크를 줄 수 있습니다.",
+      "insight": "Lia Select의 가상 상품 사진 실습에는 손잡이와 본체처럼 인접한 부분을 구분하고 사람이 다시 표시한 영역과 비교하는 과제를 제안합니다.",
+      "action": "겹친 물체와 작은 부분에서 표시 정확도와 예외 사례를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-19-story-2.png",
+        "alt": "물체의 점과 영역을 표시하는 가상의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "IBM Granite",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "IBM Granite Switch, 요청 분류를 별도로 평가",
+      "summary": "IBM은 내부 서비스의 요청 분류 실험에서 처리 시간과 판단 일치율을 공개했습니다.",
+      "fact": "IBM은 12월 17일 Granite Switch 4.1.2를 공개하며 내부 서비스 AskIBM의 요청 분류 시험을 소개했습니다. 실험실에서 세 어댑터가 한 요청을 처리하는 데 중앙값 3.65초가 걸렸습니다. 학습에 쓰지 않은 실제 요청 1,000건에서 답변 또는 인계 판단이 기존 비교 모델과 85% 일치했습니다. 일치율은 해당 비교의 결과입니다.",
+      "insight": "AP 기업 교육에는 같은 가상 지원 요청을 즉시 답변, 추가 질문, 담당자 인계로 나누고 각 분류의 오류 비용과 처리 시간을 기록하는 과제를 제안합니다.",
+      "action": "비교 대상, 측정 구간, 틀린 분류의 유형과 인계 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-19-story-3.png",
+        "alt": "요청 분류를 선로 전환으로 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm, 소규모 팀의 협업 학습 실험",
+      "summary": "Hugging Face는 수학 문제에서 협업에 맞춰 학습한 모델 팀을 비교했습니다.",
+      "fact": "Hugging Face는 12월 17일 SmolSwarm을 공개했습니다. 연구팀은 Qwen3.5-9B를 성공적인 협업 기록으로 추가 학습시키고 두 수학 벤치마크에서 평가했습니다. 연구팀은 추가 학습한 에이전트 네 개가 기본 모델 에이전트 열여섯 개와 비슷한 정확도를 더 적은 토큰으로 얻었다고 보고했습니다.",
+      "insight": "AP의 콘텐츠 교육에는 같은 자료를 개별로 검토한 뒤 서로의 근거를 확인하는 가상 편집 실습을 제안합니다. 정확도와 투입 시간을 함께 기록할 수 있습니다.",
+      "action": "평가 문제, 팀 규모, 토큰 사용량과 재현 범위를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-19-story-4.png",
+        "alt": "각자 풀이를 검토하는 성인 학습자들의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "published": "2026-12-17",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Hugging Face, 외부 모델 평가의 접근 범위를 조사",
+      "summary": "공개 자료에 기록된 제삼자 접근 기회와 평가 분야를 비교했습니다.",
+      "fact": "Hugging Face 정책 연구진은 12월 17일 AI 평가 기관 72곳을 검토한 자료를 공개했습니다. 이 가운데 31곳은 출시 전 평가나 개발사 내부에 참여하는 평가에 접근했다는 공개 기록이 있었고, 그중 25곳은 미국이나 영국에 본부를 뒀습니다. 이 집계는 연구진이 검토한 기관과 공개 기록을 기준으로 합니다.",
+      "insight": "AP의 AI 교육에는 가상 조달 사례에서 현지 언어 검증, 독립 평가 자료, 서비스 이용 조건을 나란히 적는 과제를 제안합니다.",
+      "action": "기관 표본, 근거 공개 여부, 평가 언어와 이용 환경을 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-19-story-5.png",
+        "alt": "평가 담당자가 자료를 살피는 가상의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
