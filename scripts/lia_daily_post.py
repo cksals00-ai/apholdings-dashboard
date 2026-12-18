@@ -66,10 +66,10 @@ def main():
     recent = history[:40]
     ours = {first_line(x["caption"]) for x in queue}
     now = datetime.datetime.now(datetime.timezone.utc)
-    for m in recent:   # 다른 시리즈 게시물은 상관하지 않는다 — 이 시리즈가 최근 18시간 안에 올라갔을 때만 건너뜀
+    for m in recent:   # 2026-12-18 클레어: 하루 한 편 — 어느 시리즈든 최근 18시간 안에 올라간 게시물이 있으면 건너뜀(직접 게시와 겹침 방지)
         t = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        if first_line(m.get("caption")) in ours and (now - t).total_seconds() < 18 * 3600:
-            print("이 시리즈 오늘 편 이미 게시됨 — 건너뜀"); return 0
+        if (now - t).total_seconds() < 18 * 3600:
+            print("최근 18시간 안에 게시물 있음 — 건너뜀:", first_line(m.get("caption"))[:40]); return 0
     captions = [m.get("caption") or "" for m in history]
     lines = {first_line(c) for c in captions}
     for x in queue:
