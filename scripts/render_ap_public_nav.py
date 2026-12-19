@@ -5,15 +5,15 @@ from pathlib import Path
 import re,sys
 
 LANGS={
- "ko":("한국어","홈","툰메이트","메뉴","언어","뉴스","회사 소개","관리자","사이트맵",("인텔리전스","게임","교육","엔터테인먼트","쇼핑","스포츠","플레이"),"툰메이트 첫 주 작품 읽기","오리지널 웹툰 6작품 · 한국어·영어"),
- "en":("English","Home","ToonMate","Menu","Language","News","About","Admin","Sitemap",("Intelligence","Games","Education","Entertainment","Shop","Sports","Play"),"Read ToonMate’s opening week","Six original webcomics in Korean and English"),
- "fr":("Français","Accueil","ToonMate","Menu","Langue","Actualités","À propos","Administration","Plan du site",("Intelligence","Jeux","Éducation","Divertissement","Boutique","Sports","Jouer"),"Lire la première semaine de ToonMate","Six webtoons originaux en coréen et en anglais"),
- "vi":("Tiếng Việt","Trang chủ","ToonMate","Menu","Ngôn ngữ","Tin tức","Giới thiệu","Quản trị","Sơ đồ trang",("Trí tuệ","Trò chơi","Giáo dục","Giải trí","Cửa hàng","Thể thao","Chơi"),"Đọc tuần đầu của ToonMate","Sáu truyện tranh gốc bằng tiếng Hàn và tiếng Anh"),
- "ja":("日本語","ホーム","ToonMate","メニュー","言語","ニュース","会社概要","管理","サイトマップ",("インテリジェンス","ゲーム","教育","エンタメ","ショップ","スポーツ","プレイ"),"ToonMateの第1週を読む","韓国語・英語のオリジナルウェブトゥーン6作品"),
- "zh-cn":("简体中文","首页","ToonMate","菜单","语言","新闻","关于我们","管理","网站地图",("智能","游戏","教育","娱乐","商店","体育","游玩"),"阅读 ToonMate 首周作品","6 部韩语、英语原创网络漫画"),
+ "ko":("한국어","홈","툰메이트","메뉴","언어","뉴스","회사 소개","관리자","사이트맵",("인텔리전스","게임","교육","엔터테인먼트","쇼핑","스포츠","플레이"),"툰메이트 안내","툰메이트 개편 중"),
+ "en":("English","Home","ToonMate","Menu","Language","News","About","Admin","Sitemap",("Intelligence","Games","Education","Entertainment","Shop","Sports","Play"),"ToonMate updates","ToonMate is being updated."),
+ "fr":("Français","Accueil","ToonMate","Menu","Langue","Actualités","À propos","Administration","Plan du site",("Intelligence","Jeux","Éducation","Divertissement","Boutique","Sports","Jouer"),"À propos de ToonMate","ToonMate est en cours de mise à jour."),
+ "vi":("Tiếng Việt","Trang chủ","ToonMate","Menu","Ngôn ngữ","Tin tức","Giới thiệu","Quản trị","Sơ đồ trang",("Trí tuệ","Trò chơi","Giáo dục","Giải trí","Cửa hàng","Thể thao","Chơi"),"Thông tin về ToonMate","ToonMate đang được cập nhật."),
+ "ja":("日本語","ホーム","ToonMate","メニュー","言語","ニュース","会社概要","管理","サイトマップ",("インテリジェンス","ゲーム","教育","エンタメ","ショップ","スポーツ","プレイ"),"ToonMateのお知らせ","ToonMateは現在リニューアル中です。"),
+ "zh-cn":("简体中文","首页","ToonMate","菜单","语言","新闻","关于我们","管理","网站地图",("智能","游戏","教育","娱乐","商店","体育","游玩"),"ToonMate 公告","ToonMate 正在更新。"),
 }
 CSS='<link rel="stylesheet" href="/assets/v2/ap-public-nav.css?v=1">'
-TOON="https://ap-toonmate.sam014700.chatgpt.site"
+TOON="/ko/webtoon/"
 HEADER=re.compile(r'<header\b[^>]*class="[^"]*\bsite-header\b[^"]*"[^>]*>[\s\S]*?</header>',re.I)
 CUR=re.compile(r'<a\b(?P<attrs>[^>]*)>(?P<label>.*?)(?:</a>)',re.S|re.I)
 FAMILIES=("about","intelligence","games","edu","entertainment","shop","sports","news","sitemap","ir","products","brand","webtoon")
@@ -46,12 +46,12 @@ def shared(locale,path,original=""):
         f'<nav class="ap-nav-primary" aria-label="{escape(menu)}">{nav}</nav>'
         f'<details><summary aria-label="{escape(language)}: {escape(native)}">{locale.upper()}</summary><ul class="ap-nav-pop">{languages}</ul></details></div></header>')
 JOURNEY={
- "ko":("앱·서비스 찾기","툰메이트 읽기","제작·협업 문의"),
- "en":("Find apps and services","Read ToonMate","Ask about a project"),
- "fr":("Trouver des applications et services","Lire ToonMate","Parler de votre projet"),
- "vi":("Tìm ứng dụng và dịch vụ","Đọc ToonMate","Trao đổi về dự án"),
- "ja":("アプリ・サービスを探す","ToonMateを読む","制作・協業の相談"),
- "zh-cn":("查找应用与服务","阅读 ToonMate","咨询制作与合作"),
+ "ko":("앱·서비스 찾기","툰메이트 안내","제작·협업 문의"),
+ "en":("Find apps and services","ToonMate updates","Ask about a project"),
+ "fr":("Trouver des applications et services","À propos de ToonMate","Parler de votre projet"),
+ "vi":("Tìm ứng dụng và dịch vụ","Thông tin về ToonMate","Trao đổi về dự án"),
+ "ja":("アプリ・サービスを探す","ToonMateのお知らせ","制作・協業の相談"),
+ "zh-cn":("查找应用与服务","ToonMate 公告","咨询制作与合作"),
 }
 def hero(locale,m):
     _,_,_,_,_,_,_,_,_,_,_,sub=LANGS[locale]
@@ -88,18 +88,18 @@ def render(base,dest):
                 out,n=hero_actions.subn(lambda m:hero(sz,m),out,count=1)
                 if n!=1: raise RuntimeError("No existing hero actions for "+str(rel))
             if str(rel)=="ko/index.html":
-                out=out.replace("AP 오리지널 웹툰 「다음컷」을 한 편씩 연재합니다.","AP 오리지널 웹툰 첫 주 6작품을 한국어와 영어로 만나보세요.")
-                out=out.replace("웹툰 · 첫 연재 준비 중","웹툰 · 첫 주 6작품 공개").replace("툰메이트 · 다음컷","툰메이트")
+                out=out.replace("AP 오리지널 웹툰 「다음컷」을 한 편씩 연재합니다.","작품 공개를 잠시 쉬면서 웹툰 이용 환경을 정리하고 있어요.")
+                out=out.replace("웹툰 · 첫 연재 준비 중","웹툰 · 개편 중").replace("툰메이트 · 다음컷","툰메이트")
             write(dest,rel,out); seen.append(str(rel))
     return seen
 
 def landmarks(base,dest):
     # Keep only the existing public reader destination. Do not create a translated webtoon wrapper URL.
     rel="ko/webtoon/index.html"; f=dest/rel; t=f.read_text()
-    t=t.replace("다음컷","툰메이트").replace("첫 연재를 준비 중입니다.","첫 주 여섯 작품을 공개했습니다.")
-    t=t.replace("첫 연재 준비 중","첫 주 6작품 공개").replace(
+    t=t.replace("다음컷","툰메이트").replace("첫 연재를 준비 중입니다.","현재 작품 공개를 잠시 쉬고 있습니다.")
+    t=t.replace("첫 연재 준비 중","툰메이트 개편 중").replace(
       "공개가 시작되면 이곳에서 작품과 새 회차를 만나보실 수 있어요.",
-      '요일마다 다른 오리지널 웹툰을 한국어와 영어로 읽어 보세요.</p><p>'+link(TOON,"툰메이트에서 작품 읽기",css="button primary"))
+      '현재 공개 작품은 없어요. 새 일정은 이 페이지에서 안내할게요.</p><p lang="en">ToonMate is being updated. There are no publicly available episodes right now.')
     write(dest,rel,t)
     # Committed /en/entertainment/ was metadata-only; keep the exact URL and extant product routes.
     rel="en/entertainment/index.html"; raw=(base/rel).read_text()
@@ -107,7 +107,7 @@ def landmarks(base,dest):
         ref=(base/"en/index.html").read_text()
         footer=re.search(r"<footer\b[\s\S]*?</footer>",ref)[0]
         title='<main id="main" class="ap-home-entry"><h1>Entertainment</h1><p>Meet the characters and stories created by AP Holdings.</p>'
-        cards='<ul><li>'+link("/en/products/lia/","Lia")+'</li><li>'+link("/en/products/cubs/","Hangeul Cubs")+'</li><li>'+link(TOON,"Read ToonMate")+'</li></ul></main>'
+        cards='<ul><li>'+link("/en/products/lia/","Lia")+'</li><li>'+link("/en/products/cubs/","Hangeul Cubs")+'</li><li>'+link(TOON,"ToonMate updates")+'</li></ul></main>'
         assets=''.join(re.findall(r"<link[^>]+stylesheet[^>]*>|<script[^>]+site\.js[^>]*></script>",ref))
         write(dest,rel,raw+assets+CSS+'</head><body id="top"><a class="skip" href="#main">Skip to content</a>'+shared("en","/en/entertainment/")+title+cards+footer+'</body></html>\n')
     # Root is a compact locale gateway, not a second corporate homepage; keep the old footer and every former section's logical route.
@@ -118,7 +118,7 @@ def landmarks(base,dest):
     # Public link routes are retained as links, not automatic navigation/firing two landing events.
     locales="".join(link("/"+l+"/",v[0]+(" 홈페이지" if l=="ko" else ""),lang=l) for l,v in LANGS.items())
     fallback="".join('<li id="legacy-'+k+'">'+link(u,label)+'</li>' for k,u,label in roots)
-    gateway='<main id="main" class="ap-home-entry"><h1>AP Holdings</h1><p>원하는 언어의 공식 홈페이지로 이동하세요.</p><nav aria-label="홈페이지 언어 선택" class="ap-entry-locales">'+locales+'</nav><p>'+link(TOON,"툰메이트 첫 주 작품 읽기",css="button ghost")+'</p><details><summary>기존 페이지 바로가기</summary><ul>'+fallback+'</ul></details></main>'
+    gateway='<main id="main" class="ap-home-entry"><h1>AP Holdings</h1><p>원하는 언어의 공식 홈페이지로 이동하세요.</p><nav aria-label="홈페이지 언어 선택" class="ap-entry-locales">'+locales+'</nav><p>'+link(TOON,"툰메이트 안내",css="button ghost")+'</p><details><summary>기존 페이지 바로가기</summary><ul>'+fallback+'</ul></details></main>'
     # Small location enhancement: only recognized historical hashes, same-origin fixed URL, no general redirects.
     legacy_script="""<script defer src="/assets/v2/ap-public-root-anchors.js?v=1"></script>"""
     root=(raw[:h.start()]+shared("ko","/")+gateway+raw[f.end():]).replace("</head>",CSS+legacy_script+"</head>",1)
