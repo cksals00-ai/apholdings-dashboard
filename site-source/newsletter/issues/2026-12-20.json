@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "number": 70,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "AI가 바꾼 작업을 사람이 확인하는 법",
+  "intro": "연구 에이전트의 결정 기록과 캠페인 연결, 다국어 자막, 모델 이용 정책, 코딩 어댑터 평가를 살펴봅니다.",
+  "edition_note": "원문 표기일 기준 12월 18일 발표 5건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-20 04:03 KST.",
+  "takeaway": "AP 교육과 웹 실습에는 결과를 확인할 자료와 담당자를 과제 시작 전에 정하는 방식을 제안합니다. Lia Select의 가상 캠페인에는 채널마다 동일하게 유지해야 할 상품 정보와 최종 검토 기준을 정할 수 있습니다.",
+  "source_checked_at": "2026-12-20T04:03:14.178345+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-20-hero.gif",
+    "poster": "/img/newsletter/2026-12-20-hero.png",
+    "alt": "여러 겹의 자료에서 한 결정을 표시하는 가상 편집 장면",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "title": "OpenAI, 연구자가 에이전트의 결정을 얼마나 아는지 측정",
+      "summary": "내부 연구 설문에서 중요한 결정도 응답자가 절반가량만 맞혔습니다.",
+      "fact": "OpenAI는 12월 18일 내부 연구자가 최근 Codex 작업에서 에이전트가 내린 결정을 얼마나 파악하고 있는지 조사한 결과를 공개했습니다. 응답자가 가장 중요하다고 평가한 결정에 대한 질문 중 실제로 답을 고른 문항의 정답률은 51%였습니다. 무작위 선택 기준은 33%였습니다. 연구진은 이 결과를 내부 사례에서 사람의 감독 수준을 측정한 것으로 제시했습니다.",
+      "insight": "AP 교육에는 가상 분석에서 도구가 선택한 자료와 계산 방식을 결과를 보기 전에 참가자가 설명해 보는 과제를 제안합니다.",
+      "action": "답변을 시도한 문항과 응답을 보류한 문항, 변경 기록의 공개 여부를 구분합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-20-story-1.png",
+        "alt": "에이전트 작업을 기록과 대조하는 연구자의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "title": "ChatGPT for Marketing, 캠페인 자료를 연결하는 플러그인",
+      "summary": "OpenAI는 기존 지침과 조사 자료를 캠페인 작업에 활용하는 기능을 소개했습니다.",
+      "fact": "OpenAI는 12월 18일 ChatGPT for Marketing을 소개했습니다. Marketing 플러그인에 팀의 조사 자료, 브랜드 지침, 이전 캠페인을 연결하고 이를 기획, 제작과 성과 분석에 활용하는 방식입니다. 발표문에는 연결할 수 있는 도구의 예와 참여 팀의 활용 사례가 실렸습니다.",
+      "insight": "Lia Select에는 싱가포르 가상 캠페인의 상품 사양과 표현 지침을 먼저 정하고 메일과 광고 초안에서 같은 정보가 유지되는지 비교하는 실습을 제안합니다.",
+      "action": "연결 권한, 상품 정보의 근거, 채널별 측정 조건과 최종 승인 담당을 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-20-story-2.png",
+        "alt": "가상 상품을 여러 홍보 매체에 적용한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "NVIDIA",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "NVIDIA, 아랍어 받아쓰기에서 지시문 언어를 비교",
+      "summary": "같은 아랍어 음성 표본에서 지시문의 언어와 표현에 따라 오류율이 달라졌습니다.",
+      "fact": "NVIDIA는 12월 18일 Nemotron 3.5 Transcribe의 아랍어 음성 인식 실험을 공개했습니다. SADA 음성 6,189개를 사용한 비교에서 두 원본 지시문을 각각 사용했을 때 영어 조건의 단어 오류율은 56.55%, 아랍어 조건은 45.27%였습니다. 지시를 서로 번역한 추가 시험에서는 언어와 문구가 모두 결과에 영향을 줬다고 보고했습니다.",
+      "insight": "AP 콘텐츠 실습에는 사용 권한이 있는 음성 샘플을 고정하고 지시문 언어와 문구를 한 번에 하나씩 바꿔 자막을 비교하는 과제를 제안합니다.",
+      "action": "같은 음성 파일과 평가 규칙을 사용하고 고유명사와 혼용 언어 오류를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-20-story-3.png",
+        "alt": "마이크와 음성 파형으로 받아쓰기 시험을 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Anthropic",
+      "published": "2026-12-18",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Anthropic, 다음 Opus의 사전학습 연구 제한 예고",
+      "summary": "Anthropic은 적용 예정 모델과 정책의 대상 범위를 밝혔습니다.",
+      "fact": "Anthropic은 12월 18일 다음 Opus 모델부터 대규모 언어 모델의 사전학습 연구를 제한하겠다고 밝혔습니다. 언어 모델 이외의 코딩과 기계학습 업무는 정책의 대상에서 제외한다고 설명했습니다. 제한이 적용되면 사용자에게 표시하며 의도하지 않은 작업도 제한될 수 있다고 덧붙였습니다.",
+      "insight": "AP의 기업 교육에는 가상 도입 사례에서 업무별 사용 조건, 제한 안내가 표시될 때의 담당자, 승인된 대안을 기록하는 과제를 제안합니다.",
+      "action": "정책 발표일과 적용 시점, 대상 모델과 작업 범위를 구분합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-20-story-4.png",
+        "alt": "연구 정책의 접근 조건을 통로로 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Hugging Face",
+      "published": "2026-12-18",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "Hugging Face, Qwen4 코딩 어댑터의 추론 단계별 실험",
+      "summary": "한 어댑터를 여러 추론 단계에 맞춰 학습한 뒤 정확도와 출력 토큰을 비교했습니다.",
+      "fact": "Hugging Face에 12월 18일 공개된 연구는 Qwen4-35B-A3B의 기본 가중치를 유지한 채 코딩 보조 도구에 맞춰 어댑터를 학습했습니다. SWE-bench Pro Hard에서 높은 추론 단계로 평가한 결과, 기본 모델과 어댑터를 적용한 모델이 세 번 시도 기준 평균 69.3%의 풀이율을 기록했습니다. 출력 토큰 분석은 풀이율과 표본이 다를 수 있어 비교 조건을 함께 제시했습니다.",
+      "insight": "AP 웹 실습에는 같은 가상 수정 요청에서 테스트 통과율과 사람이 다시 고친 횟수, 처리 시간을 함께 기록하는 과제를 제안합니다.",
+      "action": "추론 단계, 시도 횟수, 비교에 포함한 과제와 토큰 집계 기준을 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-20-story-5.png",
+        "alt": "교체식 렌즈로 모델 조정을 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
