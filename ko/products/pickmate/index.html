@@ -29,18 +29,46 @@ body{background:#0B0F17;color:#F2F5FA}
 .pm-steps b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
 .pm-note{color:#9AA6B8;font-size:14px;line-height:1.6;margin-top:22px}
 @media(max-width:820px){.pm-hero{grid-template-columns:1fr}.pm-drops{height:260px}.pm-drop{width:170px;height:170px}.pm-drop b{font-size:44px}.pm-axes{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-paths{grid-template-columns:1fr}.pm-steps{grid-template-columns:1fr}}
+.pm-hero-acts{display:flex;gap:10px;flex-wrap:wrap}.pm-action.ghost{background:transparent;border:1px solid #3A4A62}.pm-action.ghost:hover{background:#141B27}
+.pm-sample{margin-top:clamp(40px,6vw,72px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:center;background:#111824;border:1px solid #2A3547;border-radius:12px;padding:clamp(20px,3.5vw,40px)}
+.pm-sample h2{margin:8px 0 12px}.pm-sample-copy>p{color:#B5C0D0;font-size:16px;line-height:1.65;margin:0}
+.pm-sample-meta{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pm-sample-meta li{border-top:1px solid #2A3547;padding-top:10px;color:#9AA6B8;font-size:13px;line-height:1.4}.pm-sample-meta b{display:block;color:#fff;font-size:20px;font-weight:800}
+.pm-sample-acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pm-dl{color:#8CC8FF!important;font-size:14px;font-weight:600;padding:0 6px}
+.pm-sample-note{font-size:13px!important;color:#F6C766!important;margin-top:14px!important}
+.pm-sample-img{display:block;border-radius:8px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);transition:transform .2s}.pm-sample-img:hover{transform:translateY(-2px)}.pm-sample-img img{display:block;width:100%;height:auto}
+@media(max-width:820px){.pm-sample{grid-template-columns:1fr}.pm-sample-img{order:-1}}
+@media (prefers-reduced-motion:reduce){.pm-sample-img{transition:none}}
 </style><link rel="stylesheet" href="/assets/v2/ap-public-nav.css?v=1"></head><body><a class="skip" href="#main">본문으로 이동</a><header class="site-header ap-public-nav" data-ap-nav="v1"><div class="ap-nav-shell"><a class="ap-nav-brand" href="/ko/" aria-label="AP Holdings"><img src="/img/ap_mark.png" alt="" width="29" height="14">AP HOLDINGS</a><nav class="ap-nav-primary" aria-label="메뉴"><a href="/ko/">홈</a><a href="/ko/webtoon/" class="ap-nav-feature">툰메이트</a><a href="/ko/news/">뉴스</a><a href="/ko/about/">회사 소개</a><details><summary>메뉴</summary><ul class="ap-nav-pop"><li><a href="/ko/intelligence/">인텔리전스</a></li><li><a href="/ko/games/">게임</a></li><li><a href="/ko/edu/">교육</a></li><li><a href="/ko/entertainment/">엔터테인먼트</a></li><li><a href="/ko/shop/">쇼핑</a></li><li><a href="/ko/sports/">스포츠</a></li><li><a href="/play/">플레이</a></li><li><a href="/ko/news/">뉴스</a></li><li><a href="/ko/about/">회사 소개</a></li><li><a href="/ko/sitemap/">사이트맵</a></li><li><a href="/admin/">관리자</a></li></ul></details></nav><details><summary aria-label="언어: 한국어">KO</summary><ul class="ap-nav-pop"><li><a href="/ko/" lang="ko" aria-current="page">한국어</a></li><li><a href="/en/" lang="en">English</a></li><li><a href="/fr/" lang="fr">Français</a></li><li><a href="/vi/" lang="vi">Tiếng Việt</a></li><li><a href="/ja/" lang="ja">日本語</a></li><li><a href="/zh-cn/" lang="zh-cn">简体中文</a></li></ul></details></div></header><main id="main" class="pm" data-pickmate-story="keyword-v3">
 <section class="pm-hero" aria-labelledby="pm-title">
   <div>
     <p class="pm-eyebrow"><span class="pm-word">PICK<span style="color:#5BB8FF">MATE</span></span> · AI 검색 노출·전환 진단</p>
     <h1 id="pm-title">키워드 단위<br>AI 노출 지수</h1>
     <p class="pm-lead">주요 AI 검색 서비스가 키워드별로 어떤 업체를 추천하는지, 정보가 정확한지, 예약·구매로 이어지는지를 측정해 0–100 지수로 제공합니다. 지수가 낮은 키워드는 신규 진입 기회로 분류합니다.</p>
-    <p class="pm-status">기획 단계 · 파일럿 진단 준비 중</p><br>
-    <a class="pm-action" href="mailto:alfred.park@apholdings.kr?subject=%5BPICKMATE%5D%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">도입 문의</a>
+    <p class="pm-status">기획 단계 · 예시 리포트 공개</p><br>
+    <div class="pm-hero-acts"><a class="pm-action" href="#sample">예시 리포트 보기</a>
+    <a class="pm-action ghost" href="mailto:alfred.park@apholdings.kr?subject=%5BPICKMATE%5D%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">도입 문의</a></div>
   </div>
   <div class="pm-drops" aria-hidden="true">
     <div class="pm-drop"><div><b>0–100</b>AI 노출 지수</div></div>
   </div>
+</section>
+<section class="pm-sample" id="sample" aria-labelledby="pm-sample-title">
+  <div class="pm-sample-copy">
+    <p class="pm-eyebrow">SAMPLE REPORT</p>
+    <h2 id="pm-sample-title">예시 리포트</h2>
+    <p>동해안 대형 리조트 한 곳을 「A리조트」로 익명 처리해 만든 진단 리포트입니다. AI 3곳에 같은 질문 60회를 물어 노출 지수, AI별 편차, AI가 고른 업체, 근거 응답, 개선 과제와 기대 효과를 정리했습니다.</p>
+    <ul class="pm-sample-meta"><li><b>8쪽</b>PDF 리포트</li><li><b>60회</b>Claude · Gemini · ChatGPT</li><li><b>월간</b>대시보드로 추이 관리</li></ul>
+    <div class="pm-sample-acts">
+      <a class="pm-action" href="/ko/products/pickmate/sample/">대시보드로 보기</a>
+      <a class="pm-action ghost" href="/ko/products/pickmate/sample/pickmate-sample-report.pdf" target="_blank" rel="noopener">PDF 보기</a>
+      <a class="pm-dl" href="/ko/products/pickmate/sample/pickmate-sample-report.pdf" download>PDF 내려받기 (170KB)</a>
+    </div>
+    <p class="pm-sample-note">예시 리포트 · 모든 수치와 응답은 가상 측정값이며 업체명은 익명 표기입니다.</p>
+  </div>
+  <a class="pm-sample-img" href="/ko/products/pickmate/sample/pickmate-sample-report.pdf" target="_blank" rel="noopener" aria-label="예시 리포트 PDF 열기">
+    <img src="/ko/products/pickmate/sample/report-preview.webp" width="1200" height="837" alt="픽메이트 예시 리포트 표지와 진단 요약 쪽: A리조트 노출 지수 31점, 자사 언급률 13%, 공식 예약 연결 0%, 키워드 시장 지수 69점" loading="eager">
+  </a>
 </section>
 <section class="pm-sec" aria-labelledby="pm-axes-title">
   <h2 id="pm-axes-title">평가 지표</h2>
