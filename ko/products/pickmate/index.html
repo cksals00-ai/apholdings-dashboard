@@ -8,11 +8,13 @@ body{background:#0B0F17;color:#F2F5FA}
 .pm h1{font-size:clamp(36px,5vw,64px);line-height:1.15;letter-spacing:-.05em;margin:14px 0 0;color:#fff}
 .pm-lead{color:#B5C0D0;font-size:clamp(16px,1.6vw,20px);line-height:1.6;margin:18px 0 26px;max-width:34ch}
 .pm-status{display:inline-block;font-size:13px;font-weight:700;color:#F6C766;margin:0 0 14px}
-.pm-action{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:28px;background:#2E8BEA;color:#fff!important;font-weight:700;text-decoration:none}
+.pm-action{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:10px;background:#2E8BEA;color:#fff!important;font-weight:700;text-decoration:none}
 .pm-action:hover{background:#1E6FD9}
-.pm-drops{position:relative;height:320px}
-.pm-drop{position:absolute;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.5),rgba(255,255,255,0) 30%),var(--c);color:var(--t,#fff);font-weight:700}
-.pm-drop b{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1}
+.pm-drops{position:relative;height:320px;display:flex;align-items:center;justify-content:center}
+.pm-drop{width:240px;height:240px;border-radius:50% 0 50% 50%;transform:rotate(-45deg);background:linear-gradient(135deg,#5BB8FF,#1E5FC0);box-shadow:0 30px 60px rgba(30,111,217,.25);display:flex;align-items:center;justify-content:center}
+.pm-drop>div{transform:rotate(45deg);display:flex;flex-direction:column;align-items:center;color:#fff;font-weight:700;font-size:15px}
+.pm-drop b{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1;font-size:84px}
+.pm-num{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;background:#141B27;border:1px solid #2A3547;color:#8CC8FF}
 .pm h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;margin:0 0 18px;color:#fff}
 .pm-sec{margin-top:clamp(48px,7vw,88px)}
 .pm-axes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
@@ -20,14 +22,13 @@ body{background:#0B0F17;color:#F2F5FA}
 .pm-axes b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:40px;color:#8CC8FF;line-height:1}
 .pm-axes h3{margin:8px 0 6px;font-size:18px}.pm-axes p{margin:0;color:#B5C0D0;font-size:15px;line-height:1.55}
 .pm-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.pm-path{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start}
-.pm-path .pm-drop{position:static;width:64px;height:64px;font-size:26px}
+.pm-path{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
 .pm-path h3{margin:6px 0 6px;font-size:18px}.pm-path p{margin:0;color:#B5C0D0;font-size:15px;line-height:1.55}
 .pm-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .pm-steps li{border-top:1px solid #2A3547;padding-top:14px;color:#B5C0D0;font-size:15px;line-height:1.5}
 .pm-steps b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
 .pm-note{color:#9AA6B8;font-size:14px;line-height:1.6;margin-top:22px}
-@media(max-width:820px){.pm-hero{grid-template-columns:1fr}.pm-drops{height:240px;transform:scale(.8);transform-origin:left top}.pm-axes{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-paths{grid-template-columns:1fr}.pm-steps{grid-template-columns:1fr}}
+@media(max-width:820px){.pm-hero{grid-template-columns:1fr}.pm-drops{height:260px}.pm-drop{width:190px;height:190px}.pm-drop b{font-size:64px}.pm-axes{grid-template-columns:repeat(2,minmax(0,1fr))}.pm-paths{grid-template-columns:1fr}.pm-steps{grid-template-columns:1fr}}
 </style></head><body><a class="skip" href="#main">본문으로 이동</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="/ko/" aria-label="AP Holdings home"><span class="brand-mark"><img src="/img/ap_mark.png" alt="" width="29" height="14"></span>AP HOLDINGS</a><nav class="desktop-nav nav-v4" aria-label="Main"><a href="/ko/">홈</a><a href="/ko/intelligence/">Intelligence</a><a href="/ko/games/">Games</a><a href="/ko/edu/">Edu</a><a href="/ko/entertainment/">Entertainment</a><a href="/ko/shop/">Shop</a><a href="/ko/sports/">Sports</a><a href="/play/" class="nav-play">Play</a><a href="/ko/news/">뉴스</a><a href="/ko/about/">회사 소개</a><a href="/admin/" class="nav-admin">관리자</a><a href="/ko/sitemap/">사이트맵</a></nav><details class="language"><summary aria-label="언어">KO</summary><ul><li><a href="/ko/" lang="ko">한국어</a></li><li><a href="/en/" lang="en">English</a></li><li><a href="/vi/" lang="vi">Tiếng Việt</a></li><li><a href="/ja/" lang="ja">日本語</a></li><li><a href="/zh-cn/" lang="zh-cn">简体中文</a></li><li><a href="/fr/" lang="fr">Français</a></li></ul></details><details class="mobile-menu"><summary>메뉴</summary><nav aria-label="Mobile" class="m-nav-v4"><a href="/ko/">홈</a><details class="m-group"><summary>Business</summary><div><a href="/ko/intelligence/">Intelligence</a><a href="/ko/games/">Games</a><a href="/ko/edu/">Edu</a><a href="/ko/entertainment/">Entertainment</a><a href="/ko/shop/">Shop</a><a href="/ko/sports/">Sports</a></div></details><a href="/play/" class="nav-play">Play</a><a href="/ko/news/">뉴스</a><a href="/ko/about/">회사 소개</a><a href="/admin/" class="nav-admin">관리자</a><div class="m-foot"><a href="/ko/sitemap/" class="m-sitemap">사이트맵</a><details class="m-lang"><summary>한국어 ⌄</summary><div><a href="/ko/" lang="ko">한국어</a><a href="/en/" lang="en">English</a><a href="/vi/" lang="vi">Tiếng Việt</a><a href="/ja/" lang="ja">日本語</a><a href="/zh-cn/" lang="zh-cn">简体中文</a><a href="/fr/" lang="fr">Français</a></div></details></div></nav></details></div></header><main id="main" class="pm" data-pickmate-story="keyword-v2">
 <section class="pm-hero" aria-labelledby="pm-title">
   <div>
@@ -38,10 +39,7 @@ body{background:#0B0F17;color:#F2F5FA}
     <a class="pm-action" href="mailto:alfred.park@apholdings.kr?subject=%5BPICKMATE%5D%20AI%20%EA%B2%80%EC%83%89%20%EB%85%B8%EC%B6%9C%20%ED%82%A4%EC%9B%8C%EB%93%9C%20%EC%A0%90%EC%88%98%20%EB%AC%B8%EC%9D%98">키워드 점수 문의하기</a>
   </div>
   <div class="pm-drops" aria-hidden="true">
-    <div class="pm-drop" style="--c:#1E6FD9;left:0;top:30px;width:190px;height:190px"><b style="font-size:60px">30</b>노출</div>
-    <div class="pm-drop" style="--c:#2E8BEA;left:200px;top:0;width:140px;height:140px"><b style="font-size:46px">30</b>전환</div>
-    <div class="pm-drop" style="--c:#3FA2F0;--t:#06213F;left:330px;top:120px;width:140px;height:140px"><b style="font-size:46px">20</b>의도</div>
-    <div class="pm-drop" style="--c:#8CC8FF;--t:#06213F;left:200px;top:170px;width:110px;height:110px"><b style="font-size:38px">20</b>정확</div>
+    <div class="pm-drop"><div><b>100</b>키워드 점수</div></div>
   </div>
 </section>
 <section class="pm-sec" aria-labelledby="pm-axes-title">
@@ -56,9 +54,9 @@ body{background:#0B0F17;color:#F2F5FA}
 <section class="pm-sec" aria-labelledby="pm-paths-title">
   <h2 id="pm-paths-title">점수를 올리고, 손님까지 이어요</h2>
   <div class="pm-paths">
-    <div class="pm-path"><div class="pm-drop" style="--c:#8CC8FF;--t:#06213F" aria-hidden="true"><b>1</b></div><div><h3>정보 통로</h3><p>AI가 읽기 좋게 공식 정보를 글로 정리하고 틀린 정보를 바로잡아요.</p></div></div>
-    <div class="pm-path"><div class="pm-drop" style="--c:#3FA2F0;--t:#06213F" aria-hidden="true"><b>2</b></div><div><h3>거래 통로</h3><p>AI 답에서 바로 예약·구매되도록 예약·판매 채널을 연결해요.</p></div></div>
-    <div class="pm-path"><div class="pm-drop" style="--c:#1E6FD9" aria-hidden="true"><b>3</b></div><div><h3>직결 통로</h3><p>빈 객실·재고·영업 여부를 AI가 직접 물어볼 수 있게 연결해요.</p></div></div>
+    <div class="pm-path"><div class="pm-num" aria-hidden="true">1</div><div><h3>정보 통로</h3><p>AI가 읽기 좋게 공식 정보를 글로 정리하고 틀린 정보를 바로잡아요.</p></div></div>
+    <div class="pm-path"><div class="pm-num" aria-hidden="true">2</div><div><h3>거래 통로</h3><p>AI 답에서 바로 예약·구매되도록 예약·판매 채널을 연결해요.</p></div></div>
+    <div class="pm-path"><div class="pm-num" aria-hidden="true">3</div><div><h3>직결 통로</h3><p>빈 객실·재고·영업 여부를 AI가 직접 물어볼 수 있게 연결해요.</p></div></div>
   </div>
 </section>
 <section class="pm-sec" aria-labelledby="pm-steps-title">
