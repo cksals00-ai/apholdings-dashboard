@@ -3,11 +3,31 @@
 Runs on the disposable .pages-site copy only; the repository keeps the
 original files. Names and paths stay the same, so every link keeps working.
 """
-import io, os, subprocess, sys, tempfile
+import datetime, io, os, re, subprocess, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageSequence
 
 LIMIT = 950 * 1024 * 1024
+# AP News registration compares the public PDF and images byte for byte with
+# the repository copy, so recent editions (and the "latest" PDF) ship as-is.
+KEEP_DAYS = 3
+DATE_IN_NAME = re.compile(r'(20\d\d-\d\d-\d\d)')
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def keep_original(path, today=None):
+    name = os.path.basename(path)
+    if 'latest' in name.lower():
+        return True
+    m = DATE_IN_NAME.search(name)
+    if not m:
+        return False
+    try:
+        day = datetime.date.fromisoformat(m.group(1))
+    except ValueError:
+        return False
+    today = today or datetime.datetime.now(KST).date()
+    return day > today - datetime.timedelta(days=KEEP_DAYS)
 PNG_MAX_W = 1200
 GIF_MAX_W = 600
 
@@ -86,6 +106,9 @@ def main(root):
     for sub, exts in (('img/newsletter', ('.png', '.gif')), ('newsletters', ('.pdf',))):
         for d, _, fs in os.walk(os.path.join(root, sub)):
             targets += [os.path.join(d, f) for f in fs if f.lower().endswith(exts)]
+    kept = [t for t in targets if keep_original(t)]
+    targets = [t for t in targets if t not in set(kept)]
+    print(f'Left {len(kept)} recent edition files unchanged for byte-for-byte verification')
     start = tree_size(root)
     with ProcessPoolExecutor() as pool:
         results = list(pool.map(shrink, sorted(targets)))
