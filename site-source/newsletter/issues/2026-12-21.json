@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-21",
+  "number": 71,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "파일과 이미지가 오가는 AI 작업의 확인 지점",
+  "intro": "파일 전송과 화면 가리기, 도구의 이미지 반환, 프로젝트 태그, 실시간 영상 대화의 제공 범위를 살펴봅니다.",
+  "edition_note": "원문 표기일 기준 12월 18일 발표 5건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-21 03:57 KST.",
+  "takeaway": "AP 교육과 웹 실습에는 파일의 목적지와 열람 권한, 화면에 표시할 정보와 비용 분류를 작업 전에 정하는 과제를 제안합니다. Lia Select의 가상 상품 사진에는 원본과 설명을 대조하는 절차를 둘 수 있습니다.",
+  "source_checked_at": "2026-12-21T03:57:50.040996+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-21-hero.gif",
+    "poster": "/img/newsletter/2026-12-21-hero.png",
+    "alt": "작업 공간 사이로 문서가 건너가는 가상 편집 장면",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "url": "https://claude.com/changelog/files-now-work-with-connectors",
+      "source": "Anthropic",
+      "published": "2026-12-18",
+      "title": "Claude, 연결 앱 간 파일 전송 정식 제공",
+      "summary": "지원되는 연결 앱으로 파일을 보내거나 그 앱의 파일을 저장할 수 있습니다.",
+      "fact": "Anthropic은 12월 18일 연결 앱을 통한 파일 전송 기능을 정식 제공한다고 밝혔습니다. 사용자는 Claude에 지원되는 앱으로 자신의 파일을 보내거나 연결 앱의 파일을 저장해 달라고 요청할 수 있습니다.",
+      "insight": "AP 콘텐츠 실습에는 가상 홍보물을 전송하기 전에 파일 버전, 목적지 폴더, 열람 권한을 확인하는 과제를 제안합니다.",
+      "action": "지원 앱과 접근 권한, 최종 파일과 저장 위치를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-21-story-1.png",
+        "alt": "문서가 다른 작업 공간으로 이동하는 가상의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+      "source": "Anthropic",
+      "published": "2026-12-18",
+      "title": "Claude 개인 금융 베타, 잔액 가리기 모드",
+      "summary": "개인 금융 화면에서 주변 사람에게 잔액이 보이는 상황을 줄이는 기능입니다.",
+      "fact": "Anthropic은 12월 18일 개인 금융에 프라이버시 모드를 추가했습니다. 잔액을 가린 상태로 개인 금융 화면을 열 수 있습니다. 개인 금융은 미국의 Pro, Max, Ultra 플랜에 베타로 제공되며, 해당 모드는 웹과 데스크톱, Android 13 이상, 최신 iPhone 앱에서 지원됩니다.",
+      "insight": "AP 웹 실습에는 가상 관리자 화면에서 금액을 가린 상태와 표시한 상태의 이용 흐름을 비교하는 과제를 제안합니다.",
+      "action": "플랜과 기기 지원 범위, 화면 공유와 스크린샷에서 실제 표시 상태를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-21-story-2.png",
+        "alt": "반투명 가림판이 장부를 가리는 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+      "source": "Anthropic",
+      "published": "2026-12-18",
+      "title": "Claude Messages API, 원격 도구가 반환한 이미지 지원",
+      "summary": "MCP 커넥터로 받은 이미지를 Claude가 볼 수 있는 기능이 베타로 추가됐습니다.",
+      "fact": "Anthropic은 12월 18일 Messages API에서 원격 MCP 서버의 도구가 돌려준 이미지를 Claude에 전달하는 기능을 베타로 공개했습니다. 이전에 텍스트로 표시하던 반환 내용을 실제 이미지로 넘길 수 있습니다.",
+      "insight": "Lia Select 상품 실습에는 가상의 승인된 사진에서 모델이 설명한 색상과 형태를 원본과 사람이 대조하는 과제를 제안합니다.",
+      "action": "이미지 사용 권한, 반환 형식, 누락된 이미지와 잘못 읽은 속성을 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-21-story-3.png",
+        "alt": "원격에서 전달되는 이미지를 빛으로 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "source": "Anthropic",
+      "published": "2026-12-18",
+      "title": "Claude Enterprise, 프로젝트 태그 정식 제공",
+      "summary": "프로젝트와 채팅, 세션에 조직의 비용 분류 코드를 붙이는 기능입니다.",
+      "fact": "Anthropic은 12월 18일 자격을 충족하는 Claude Enterprise 조직에 프로젝트 태그를 정식 제공한다고 발표했습니다. 프로젝트, 채팅, 세션을 기존 조직 코드로 표시하고 태그별 지출을 볼 수 있습니다.",
+      "insight": "AP 기업 교육에는 가상의 교육, 콘텐츠, 웹 운영 작업을 각각 표시하고 누락된 항목을 확인하는 실습을 제안합니다.",
+      "action": "조직 자격, 코드 관리 담당, 집계된 지출 범위를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-21-story-4.png",
+        "alt": "프로젝트 자료에 분류 탭을 붙인 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "OpenAI",
+      "published": "2026-12-18",
+      "title": "GPT-Live-1.2, 음성 대화에 실시간 영상 결합",
+      "summary": "OpenAI는 듣고 말하는 동안 카메라 영상도 처리하는 모델을 공개했습니다.",
+      "fact": "OpenAI는 12월 18일 GPT-Live-1.2를 공개했습니다. 음성을 듣고 말하면서 사용자가 공유한 영상도 처리합니다. ChatGPT의 iOS와 Android에서 Plus, Pro, Business, Enterprise 이용자에게 실시간 영상과 화면 공유를 제공한다고 밝혔습니다.",
+      "insight": "AP 교육에는 가상의 조립 안내에서 카메라에 보여 준 단계와 실제 안내 문장이 일치하는지 기록하는 과제를 제안합니다.",
+      "action": "카메라 권한과 공유 종료 상태, 화면에 개인 정보가 들어가는지 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-21-story-5.png",
+        "alt": "성인이 휴대전화로 모형을 보여주며 설명하는 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
