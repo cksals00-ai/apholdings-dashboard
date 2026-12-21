@@ -11,7 +11,8 @@
  .av2-content .av2-pair .av2-text-link,.av2-content .av2-actions .av2-text-link {display:inline-flex;align-items:center;min-height:44px}
  .av2-content a:focus-visible {outline:2px solid #0a6c55;outline-offset:4px}
  @media(max-width:600px){.av2-content .ap-company-intro {font-size:14px;margin-bottom:13px}}
- </style></head><body data-home="v9" id="top"><a class="skip" href="#main">본문으로 이동</a><header class="av2-header">
+ </style><link rel="stylesheet" href="/assets/v2/ap-home-storefront.css?v=20261221">
+</head><body data-home="v9" id="top"><a class="skip" href="#main">본문으로 이동</a><header class="av2-header ap-store-nav">
 <a class="av2-brand" href="/ko/" aria-label="AP 홀딩스 메인"><span class="av2-ap-mark">AP</span><span class="av2-brand-word">HOLDINGS</span></a>
 <nav class="av2-desktop" aria-label="주 메뉴">
   <a href="/ko/intelligence/">인텔리전스</a>
@@ -34,30 +35,47 @@
   <a href="/ko/shop/">쇼핑</a>
   <a href="/ko/sports/">스포츠</a>
   <a href="/ko/news/">뉴스</a>
+  <a href="/ko/webtoon/">툰메이트</a>
 </nav></details>
 <div class="av2-mobile-language"><details class="av2-language"><summary>KO</summary><nav aria-label="언어">
 <a href="/ko/" lang="ko">한국어</a><a href="/en/" lang="en">English</a><a href="/fr/" lang="fr">Français</a><a href="/vi/" lang="vi">Tiếng Việt</a><a href="/ja/" lang="ja">日本語</a><a href="/zh-cn/" lang="zh-CN">简体中文</a></nav></details></div>
 </header><main id="main"><div class="av2-content">
-<section class="av2-hero av2-wrap" aria-labelledby="home-v2-hero">
+<section class="av2-hero av2-wrap ap-store-hero" aria-labelledby="home-v2-hero">
  <div class="av2-hero-copy">
  <div class="av2-product"><span>픽메이트 <small>파일럿 준비 중</small></span></div>
- <h1 id="home-v2-hero">AI가 소개한<br>우리 숙소,<br>맞나요?</h1>
- <p>손님이 예약 전에 AI에 묻는 질문으로 답을 확인하고, 틀린 정보는 고칠 곳과 문구를 알려드립니다.</p>
- <div class="av2-actions"><a class="av2-primary" href="/ko/products/pickmate/">픽메이트 소개 <span aria-hidden="true">→</span></a><a class="av2-text-link" href="/ko/products/pickmate/#sample">예시 리포트 <span aria-hidden="true">→</span></a></div>
+ <h1 id="home-v2-hero"><span class="ap-store-headline-line">AI가 틀리게 안내한</span> <span class="ap-store-headline-line">숙소 정보, 찾아드립니다.</span></h1>
+ <p>체크인·주차·반려동물 안내가 실제와 다른지 확인합니다. 고칠 곳과 바로 붙여 넣을 문구를 드리고, 고친 뒤 같은 질문으로 다시 확인합니다.</p>
+ <div class="av2-actions"><a class="av2-primary" href="/ko/products/pickmate/">픽메이트 소개 <span aria-hidden="true">→</span></a><a class="av2-text-link" href="#pickmate-example">한 장 처방전 예시 <span aria-hidden="true">→</span></a></div>
  </div>
- <figure class="av2-scene">
+ <div class="ap-store-visual">
+  <picture class="ap-store-photo" aria-hidden="true">
+   <source media="(max-width:680px)" srcset="/media/ap/pickmate-home-lobby-640.webp">
+   <img src="/media/ap/pickmate-home-lobby-1536.webp" alt="" width="1536" height="1024" fetchpriority="high" decoding="async">
+  </picture>
+ <figure class="av2-scene ap-store-audit">
   <div class="av2-app" role="group" aria-label="픽메이트 처방 예시">
    <div class="av2-appbar"><strong>PickMate</strong><span class="av2-direction">AI 답 <span aria-hidden="true">→</span> 실제 조건</span></div>
-   <div class="av2-transcript"><p class="av2-label">AI가 한 답</p><p>체크인은 오후 2시부터 가능합니다.</p><hr><p class="av2-label">담당자가 확인한 조건</p><p>체크인은 오후 3시부터입니다.</p></div>
+   <div class="av2-transcript"><div><p class="av2-label">AI가 한 답</p><p>체크인은 오후 2시부터 가능합니다.</p></div><div><p class="av2-label">담당자가 확인한 조건</p><p>체크인은 오후 3시부터입니다.</p></div><div class="ap-example-fix"><p class="av2-label">홈페이지에 넣을 문구</p><p class="ap-example-location">홈페이지 › 객실 이용 안내</p><p>“체크인은 오후 3시부터 가능합니다.”</p></div></div>
   </div>
-  <figcaption>설명을 위해 만든 예시 문장</figcaption>
+  <figcaption>가상 숙소 예시 · 실제 진단 결과 아님</figcaption>
  </figure>
+ </div>
 </section>
-<section class="av2-wrap av2-featured" aria-labelledby="home-v2-focus">
+<section class="av2-wrap pm-home-sample pm-report-page" id="pickmate-example" aria-labelledby="pickmate-example-title">
+<header class="pm-report-head">
+<div class="pm-report-meta"><span>PICKMATE</span><span>가상 숙소 · 예시</span></div>
+<h2 id="pickmate-example-title">숙소 예약 안내 점검</h2>
+<p>홈페이지와 공식 예약 페이지에 반영할 문구 3건입니다.</p>
+</header>
+<div class="pm-report-columns" aria-hidden="true"><span>수정 위치</span><span>교체할 문구</span></div>
+<div class="pm-report-rows"><article class="pm-report-row pm-home-fix"><div class="pm-report-caption"><span aria-hidden="true">01</span><h3>체크인</h3><p>공식 홈페이지 › 객실 이용 안내</p></div><div class="pm-report-answer"><p class="pm-report-quote">체크인은 오후 3시부터 가능합니다.</p><p>현재 AI 안내: 오후 2시부터 가능합니다.</p></div></article><article class="pm-report-row pm-home-fix"><div class="pm-report-caption"><span aria-hidden="true">02</span><h3>주차</h3><p>공식 예약 페이지 › 주차 안내</p></div><div class="pm-report-answer"><p class="pm-report-quote">투숙객은 객실당 차량 1대까지 무료로 주차할 수 있습니다.</p><p>현재 AI 안내: 모든 차량을 무료로 주차할 수 있습니다.</p></div></article><article class="pm-report-row pm-home-fix"><div class="pm-report-caption"><span aria-hidden="true">03</span><h3>반려동물</h3><p>공식 홈페이지 › 반려동물 동반 안내</p></div><div class="pm-report-answer"><p class="pm-report-quote">반려견은 지정 객실에서만 동반할 수 있으며, 사전 예약이 필요합니다.</p><p>현재 AI 안내: 모든 객실에서 반려견과 숙박할 수 있습니다.</p></div></article></div>
+<footer class="pm-report-foot"><strong>수정 후 확인</strong><p>같은 질문을 다시 묻고, 올바른 예약 조건과 공식 링크가 안내되는지 확인합니다.</p></footer>
+</section>
+<section class="av2-wrap av2-featured ap-store-featured" aria-labelledby="home-v2-focus">
 <h2 id="home-v2-focus">AP의 서비스</h2>
 <div class="av2-pair">
- <article><p class="av2-type">인텔리전스 · Mac용</p><h3>토크레디</h3><p>영어 회의에 한국어 자막을. 영어 원문과 한국어 자막을 한 화면에서 확인하세요.</p><a class="av2-text-link" href="/ko/products/talkready/#download">Mac용 받기 <span aria-hidden="true">↗</span></a> <a class="av2-text-link" href="/ko/products/talkready/">토크레디 소개 <span aria-hidden="true">→</span></a></article>
- <article><p class="av2-type">엔터 · 개편 중</p><h3>툰메이트</h3><p>AP 오리지널 웹툰. 작품 공개는 잠시 쉬어갑니다.</p><a class="av2-text-link" href="/ko/webtoon/">툰메이트 안내 <span aria-hidden="true">→</span></a></article>
+ <article><p class="av2-type">인텔리전스 · Mac용</p><h3>토크레디</h3><p>영어 회의에 한국어 자막을. 영어 원문과 한국어 자막을 한 화면에서 확인하세요.</p><a class="av2-text-link" href="/ko/products/talkready/#download">Mac용 받기 <span aria-hidden="true">↗</span></a> <a class="av2-text-link" href="/ko/products/talkready/">토크레디 소개 <span aria-hidden="true">→</span></a><div class="ap-store-caption-art" aria-hidden="true"><span>Let’s move the meeting to Friday.</span><span>회의를 금요일로 옮겨요.</span></div></article>
+ <article><p class="av2-type">엔터 · 개편 중</p><h3>툰메이트</h3><p>AP 오리지널 웹툰. 작품 공개는 잠시 쉬어갑니다.</p><a class="av2-text-link" href="/ko/webtoon/">툰메이트 안내 <span aria-hidden="true">→</span></a><img class="ap-store-tile-img" src="/media/ap/hub-webtoon.svg" alt="" width="960" height="600" loading="lazy"></article>
 </div>
 </section>
 <section class="av2-wrap av2-catalog" aria-labelledby="home-v2-catalog">
