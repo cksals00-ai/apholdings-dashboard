@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-22",
+  "number": 72,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "연구와 실습에 쓰는 AI, 검증할 조건",
+  "intro": "공학 설계와 물리학 연구, 기기 내 실행, 소형 로봇과 교육 관리에 AI를 적용한 사례를 살펴봅니다.",
+  "edition_note": "공식 원문 표기일 기준 12월 21일 발표 5건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-22 04:04 KST.",
+  "takeaway": "AP의 가상 교육 과제에는 장치와 입력을 고정하고 결과를 비교하는 검증 단계를 제안합니다. 공개 연구를 읽을 때는 적용 환경과 평가 상태를 함께 기록할 수 있습니다.",
+  "source_checked_at": "2026-12-22T04:04:26.673832+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-22-hero.gif",
+    "poster": "/img/newsletter/2026-12-22-hero.png",
+    "alt": "소형 로봇과 실습 자료가 놓인 가상 작업대",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "source": "OpenAI",
+      "published": "2026-12-21",
+      "url": "https://openai.com/index/voyager/",
+      "title": "OpenAI Voyager, 복잡한 공학 작업에 GPT-Ada 적용",
+      "summary": "OpenAI는 Voyager 프로그램에 처음 제공하는 모델로 GPT-Ada를 소개했습니다.",
+      "fact": "OpenAI는 12월 21일 Voyager 프로그램을 발표했습니다. 첫 모델은 GPT-Ada입니다. 발표문은 이미 최적화된 소프트웨어 개선과 여러 설계안을 병렬로 탐색하는 공학 사례를 소개했습니다. 이는 회사가 공개한 사례에 해당합니다.",
+      "insight": "AP 웹 교육에는 가상 서비스의 성능을 개선할 때 기존 테스트를 유지하고 변경 전후의 측정 조건을 고정하는 과제를 제안합니다.",
+      "action": "공개 사례의 비교 조건과 평가 범위를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-22-story-1.png",
+        "alt": "설계 모형을 살피는 작업자의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "published": "2026-12-21",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "title": "GPT-Ada를 활용한 물리학 연구, 두 편의 사전논문",
+      "summary": "연구자들이 이론 물리 문제에서 모델이 제안한 계산과 접근을 검토했습니다.",
+      "fact": "OpenAI는 12월 21일 물리학자들이 GPT-Ada를 이용한 두 편의 사전논문을 소개했습니다. 연구 사례는 우주 팽창과 양자 중력의 관계, 입자물리에서 격자를 이용한 계산을 다룹니다. 결과는 공개된 사전논문 단계입니다.",
+      "insight": "AP 교육에는 공개 연구를 읽을 때 연구자의 검증, 계산 과정, 동료 평가 상태를 구분해 기록하는 과제를 제안합니다.",
+      "action": "사전논문의 가정, 검증 범위와 후속 평가를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-22-story-2.png",
+        "alt": "추상적 도형을 검토하는 물리학자의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Liquid AI",
+      "published": "2026-12-21",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Liquid AI, 노트북과 휴대전화에서 LFM3 속도 비교",
+      "summary": "DFlash2를 적용한 실행의 속도 차이를 비교했습니다.",
+      "fact": "Liquid AI는 12월 21일 LFM3에 DFlash2를 적용한 실행 시험을 공개했습니다. 먼저 후보 출력을 만든 뒤 본 모델이 확인하는 방식으로, 발표에서 노트북과 휴대전화 시험의 최대 속도 향상을 4.5배로 제시했습니다. 이 수치는 공개 시험에서 보고한 최대값입니다.",
+      "insight": "AP 웹 실습에는 가상 오프라인 기능을 두 기기에서 실행하고 첫 응답 시간과 전체 처리 시간을 따로 기록하는 과제를 제안합니다.",
+      "action": "기기, 모델, 비교 기준과 출력 길이를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-22-story-3.png",
+        "alt": "노트북과 휴대전화의 처리 흐름을 표현한 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "NVIDIA",
+      "published": "2026-12-21",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "NVIDIA, 소형 로봇의 명령 처리 사례 공개",
+      "summary": "Isaac Sim과 Jetson Orin Nano를 활용한 Microduck 사례입니다.",
+      "fact": "NVIDIA는 12월 21일 Microduck에 자연어 지시를 전달하는 사례를 공개했습니다. 글은 Isaac Sim의 모의 환경과 Jetson Orin Nano를 사용하는 실물 환경을 소개했습니다. 특정 실험 플랫폼을 사용한 구현 사례입니다.",
+      "insight": "AP 교육에는 가상 로봇 과제에서 지시 내용과 실제 움직임을 비교하고 중지 조건을 기록하는 실습을 제안합니다.",
+      "action": "모의 환경과 실물 환경의 조건 및 작업 결과를 구분합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-22-story-4.png",
+        "alt": "작업대 위 소형 로봇의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api",
+      "title": "Claude Academy, 조직 교육 수강 상태를 관리자에게 제공",
+      "summary": "자격을 갖춘 Enterprise 조직은 관리자 인터페이스로 수강 현황을 읽을 수 있습니다.",
+      "fact": "Anthropic은 12월 21일 관리자 API에서 Claude Academy 수강 기록을 정식 제공한다고 밝혔습니다. 해당 조직의 집계 대상 과정에 대해 현재 구성원의 등록, 진행 상태, 이수 날짜를 읽을 수 있습니다.",
+      "insight": "AP 기업 교육에는 가상 수강 현황에서 미등록과 미이수를 구분하고 담당자별 열람 범위를 정하는 과제를 제안합니다.",
+      "action": "조직 자격과 집계 대상 과정, 조회 권한을 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-22-story-5.png",
+        "alt": "교육 과정 자료와 출석부의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
