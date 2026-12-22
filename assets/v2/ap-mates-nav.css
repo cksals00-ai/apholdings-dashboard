@@ -1,0 +1,6 @@
+/* Header navigation only. No body, tracking, authentication, or footer styling. */
+.ap-public-nav .ap-nav-mates{grid-column:1/-1;display:flex;justify-content:center;gap:4px;border-top:1px solid #e1e7ed}
+.ap-public-nav .ap-nav-mates a{justify-content:center;min-width:44px;min-height:44px;padding-inline:9px;white-space:nowrap}
+.ap-public-nav .ap-nav-mates a:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+@media(max-width:350px){.ap-public-nav .ap-nav-mates a{padding-inline:6px}}
+html:has(.ap-public-nav .ap-nav-mates){scroll-padding-top:112px}
