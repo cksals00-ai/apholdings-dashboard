@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-23",
+  "number": 73,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "AI 프로젝트를 연결하고 결과를 확인하는 법",
+  "intro": "프로젝트 간 메시지, 토론토 사무소 계획, Claude 모델과 3D 제작, 구조화 출력의 변경을 살펴봅니다.",
+  "edition_note": "공식 원문 표기일 기준 12월 22일 발표 2건과 21일 발표 3건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-23 03:57 KST.",
+  "takeaway": "AP의 가상 교육과 웹 실습에는 프로젝트가 주고받은 정보, 모델이 반환한 형식, 사람이 확인한 결과를 각각 기록하는 과제를 제안합니다.",
+  "source_checked_at": "2026-12-23T03:57:38.996391+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-23-hero.gif",
+    "poster": "/img/newsletter/2026-12-23-hero.png",
+    "alt": "두 작업대와 모형을 배치한 가상 편집 장면",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "source": "Anthropic",
+      "published": "2026-12-22",
+      "url": "https://claude.com/changelog/projects-can-message-each-other",
+      "title": "Claude, 프로젝트 간 메시지 기능 베타",
+      "summary": "사용자가 허용하면 한 프로젝트가 다른 프로젝트에 메시지를 보낼 수 있습니다.",
+      "fact": "Anthropic은 12월 22일 프로젝트 간 메시지 기능을 공개했습니다. Claude 앱의 Pro, Max, Ultra 플랜에서 베타로 제공됩니다.",
+      "insight": "AP 콘텐츠 교육에는 가상의 웹 출시 프로젝트가 뉴스레터 프로젝트에 공개 예정일을 묻고 전달된 날짜를 원본 일정과 대조하는 과제를 제안합니다.",
+      "action": "공식 제공 조건과 가상 과제의 결과를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-23-story-1.png",
+        "alt": "프로젝트 간 메시지를 주고받는 서류철의 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "OpenAI",
+      "published": "2026-12-22",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "title": "OpenAI, 토론토 사무소 계획 발표",
+      "summary": "OpenAI는 캐나다에서 새 사무소를 열겠다고 밝혔습니다.",
+      "fact": "OpenAI는 12월 22일 토론토에 새 사무소를 열고 현지 팀을 확대할 계획이라고 발표했습니다. 발표문은 캐나다 기업들의 기존 활용 사례를 함께 소개했습니다.",
+      "insight": "AP 기업 교육에서는 해외 거점 발표를 읽고 발표된 계획과 현재 제공되는 서비스의 조건을 각각 기록하는 실습을 제안합니다.",
+      "action": "공식 제공 조건과 가상 과제의 결과를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-23-story-2.png",
+        "alt": "겨울 토론토의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "title": "Claude Opus 5.6과 Sonnet 5.6 공개",
+      "summary": "Anthropic은 코딩, 분석, 설계에 쓰는 두 모델을 소개했습니다.",
+      "fact": "Anthropic은 12월 21일 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다. Opus의 시각과 공간 인식 개선을 소개했고, 두 모델의 토큰당 가격은 각 이전 버전과 같다고 밝혔습니다.",
+      "insight": "AP 웹 실습에는 같은 가상 수정 과제를 두 모델에 주고 테스트 통과 여부와 사람이 다시 수정한 부분을 비교하는 과제를 제안합니다.",
+      "action": "공식 제공 조건과 가상 과제의 결과를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-23-story-3.png",
+        "alt": "서로 다른 설계 모형을 비교하는 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "title": "Claude 3D Builds 베타, 설명에서 3D 초안 생성",
+      "summary": "만들고 싶은 물체를 설명하고 초안 모형을 수정할 수 있습니다.",
+      "fact": "Anthropic은 12월 21일 Claude 3D Builds 베타를 소개했습니다. 사용자가 설명한 물체의 3D 모형을 만들고 다듬을 수 있으며 Pro, Max, Ultra 플랜에서 제공한다고 안내했습니다.",
+      "insight": "Lia Select의 가상 상품 기획에는 진열대 소품의 모형을 검토할 때 실제 치수와 조립 여유를 별도로 확인하는 과제를 제안합니다.",
+      "action": "공식 제공 조건과 가상 과제의 결과를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-23-story-4.png",
+        "alt": "작업자가 점토 모형을 다듬는 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "url": "https://claude.com/changelog/structured-outputs-v2",
+      "title": "Claude 5.6 구조화 출력, 스키마 일치 조건 변경",
+      "summary": "두 모델로 전환하는 앱은 응답 형식이 맞는지 확인해야 합니다.",
+      "fact": "Anthropic은 12월 21일 Opus 5.6과 Sonnet 5.6의 구조화 출력이 지정한 스키마와 일치한다는 보장을 제공하지 않는다고 안내했습니다. 두 모델로 전환하기 전에 앱을 업데이트하라고 권고했습니다.",
+      "insight": "AP 웹 교육에는 가상 상품 데이터에서 필수 항목이 비거나 자료형이 달라진 응답을 검사하고, 검증 실패 시 화면에 표시할 문구를 작성하는 과제를 제안합니다.",
+      "action": "공식 제공 조건과 가상 과제의 결과를 따로 기록합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-23-story-5.png",
+        "alt": "빈 양식의 항목을 검토하는 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
