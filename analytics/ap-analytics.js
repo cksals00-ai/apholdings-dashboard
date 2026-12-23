@@ -110,14 +110,35 @@
     const [title,detail,allow,deny,more]=strings[path.split('/')[1] || 'ko'] || strings.ko;
     const bar=document.createElement('aside');
     bar.setAttribute('aria-label',title);
-    bar.style.cssText='font:14px/1.5 system-ui,sans-serif;padding:12px 20px;text-align:center';
+    const inlineStyle='font:14px/1.5 system-ui,sans-serif;padding:12px 20px;text-align:center;background:#fff;color:#202124;border-top:1px solid #d0d5dd;box-sizing:border-box';
+    const priorChoice=()=>{try{return window.localStorage.getItem(prefsKey);}catch{return null;}};
+    const setBarPlacement=(chosen)=>{
+      bar.style.cssText=inlineStyle+';position:static;margin:0;border-bottom:1px solid #d0d5dd;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px';
+      if(chosen){document.body.appendChild(bar);return;}
+      const main=document.querySelector('main#main');
+      const header=document.querySelector('body > header.av2-header.ap-store-nav,body > header.site-header.ap-public-nav[data-ap-nav="v1"]');
+      if(main && main.parentElement===document.body && header && (header.compareDocumentPosition(main)&Node.DOCUMENT_POSITION_FOLLOWING)){
+        document.body.insertBefore(bar,main);
+      }else{
+        const first=document.body.firstElementChild;
+        if(first && first.matches('a.skip')) first.after(bar); else document.body.prepend(bar);
+      }
+    };
     const text=document.createElement('span');text.textContent=detail+' ';
     const yes=document.createElement('button');yes.type='button';yes.textContent=allow;
     const no=document.createElement('button');no.type='button';no.textContent=deny;
     const link=document.createElement('a');link.href='/analytics/notice.html';link.textContent=more;
-    yes.addEventListener('click',()=>choose(true));
-    no.addEventListener('click',()=>choose(false));
-    bar.append(text,yes,no,link);document.body.appendChild(bar);
+    const choiceStyle='font:inherit;min-height:44px;min-width:76px;padding:8px 14px;margin:0;border:1px solid #657080;border-radius:8px;background:#fff;color:#202124;cursor:pointer';
+    yes.style.cssText=choiceStyle;
+    no.style.cssText=choiceStyle;
+    yes.addEventListener('click',()=>{choose(true);setBarPlacement(true);});
+    no.addEventListener('click',()=>{choose(false);setBarPlacement(true);});
+    const controls=document.createElement('div');
+    controls.style.cssText='display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;max-width:100%';
+    text.style.cssText='display:block;max-width:100%;min-width:0';
+    link.style.cssText='display:inline-flex;align-items:center;min-height:44px;padding:0 4px';
+    controls.append(yes,no,link);
+    bar.append(text,controls);setBarPlacement(['allow','deny'].includes(priorChoice()));
     if(opted()) enable();
   }
 })();
