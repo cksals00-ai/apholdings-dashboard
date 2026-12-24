@@ -2,11 +2,14 @@
 .apf{position:relative;isolation:isolate;overflow:hidden;background:#0a1238;color:#f3f1e8;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;scroll-margin-top:52px}
 .apf *{box-sizing:border-box}
 .apf-art{position:absolute;inset:0 auto 0 0;width:66%;z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 64%,transparent);mask-image:linear-gradient(90deg,#000 64%,transparent)}
-.apf-art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:30% 30%;opacity:0;animation:apf-show 21s linear infinite}
-.apf-art img:nth-child(1){opacity:1}
-.apf-art img:nth-child(2){animation-delay:7s;object-position:30% 45%}
-.apf-art img:nth-child(3){animation-delay:14s;object-position:30% 25%}
-@keyframes apf-show{0%{opacity:0;transform:scale(1.015)}5%{opacity:1}33.3%{opacity:1}38.3%{opacity:0;transform:scale(1.075)}100%{opacity:0;transform:scale(1.015)}}
+.apf-art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:30% 30%;animation:21s linear infinite}
+.apf-art img:nth-child(1){animation-name:apf-one}
+.apf-art img:nth-child(2){opacity:0;animation-name:apf-two;object-position:30% 45%}
+.apf-art img:nth-child(3){opacity:0;animation-name:apf-three;object-position:30% 25%}
+/* Each still fades in over the one below, so the banner never dips to the background. */
+@keyframes apf-one{0%{transform:scale(1.02)}45%{transform:scale(1.08)}46%{transform:scale(1)}100%{transform:scale(1.02)}}
+@keyframes apf-two{0%,33%{opacity:0;transform:scale(1.01)}39%{opacity:1}73%{opacity:1;transform:scale(1.07)}74%,100%{opacity:0;transform:scale(1.01)}}
+@keyframes apf-three{0%,66%{opacity:0;transform:scale(1.07)}72%,94%{opacity:1}100%{opacity:0;transform:scale(1.01)}}
 .apf-in{max-width:1240px;margin:0 auto;padding:clamp(34px,4.4vw,64px) 28px;min-height:clamp(400px,35vw,540px);display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);align-items:center}
 .apf-copy{grid-column:2;min-width:0}
 .apf .apf-kicker{margin:0 0 14px;font-size:13px;line-height:1.5;font-weight:650;letter-spacing:.09em;color:#f2cf8d}
@@ -14,7 +17,7 @@
 .apf .apf-title[lang=en],.apf .apf-sub[lang=en]{font-family:Milonga,Georgia,serif}
 .apf .apf-title[lang=en]{font-size:clamp(34px,3.9vw,56px);line-height:1.16}
 .apf .apf-sub{margin:10px 0 0;font-size:clamp(17px,1.6vw,22px);line-height:1.35;color:#cfd8f7}
-.apf .apf-lead{margin:18px 0 0;font-size:clamp(15px,1.3vw,18px);line-height:1.68;color:#dfe5f8;max-width:460px;word-break:keep-all}
+.apf .apf-lead{margin:18px 0 0;font-size:clamp(15px,1.3vw,18px);line-height:1.68;color:#dfe5f8;max-width:460px;word-break:keep-all;text-wrap:balance}
 .apf .apf-date{margin:18px 0 0;font-size:clamp(17px,1.5vw,20px);line-height:1.45;font-weight:700;color:#ffe2a6;word-break:keep-all}
 .apf .apf-facts{margin:6px 0 0;font-size:13px;line-height:1.6;color:#bcc7ea}
 .apf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:22px}
