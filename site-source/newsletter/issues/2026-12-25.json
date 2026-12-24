@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-25",
+  "number": 74,
+  "status": "published",
+  "verified": true,
+  "layout": "editorial-v2",
+  "title": "AI 작업의 설정과 결과를 확인하는 기준",
+  "intro": "편집 가능한 영상, 업무 검색, 연구 검토와 모델 설정, 데이터 보존 조건을 살펴봅니다.",
+  "edition_note": "전날 발표를 우선 조사하고 범위를 7일 이내로 넓혀 원문 표기일 12월 23일 1건, 22일 2건, 21일 2건을 선정했습니다. AI 작성 및 원문 확인. 확인 시각 2026-12-25 04:03 KST.",
+  "takeaway": "AP의 가상 교육과 콘텐츠 제작에는 입력과 작업 설정, 사람이 확인한 결과를 함께 기록하는 과제를 제안합니다. 업무 자료의 범위와 보관 조건도 도입 전에 검토할 수 있습니다.",
+  "source_checked_at": "2026-12-25T04:03:54.818734+09:00",
+  "hero": {
+    "path": "/img/newsletter/2026-12-25-hero.gif",
+    "poster": "/img/newsletter/2026-12-25-hero.png",
+    "alt": "조형 풍경 위에 펼쳐지는 붉은 리본의 가상 편집 장면",
+    "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+  },
+  "stories": [
+    {
+      "url": "https://openai.com/index/animating-worlds/",
+      "source": "OpenAI",
+      "published": "2026-12-23",
+      "title": "OpenAI, 편집 가능한 애니메이션 제작 사례 공개",
+      "summary": "GPT-Ada와 전문 3D 도구로 장면의 개별 요소를 수정하는 방식입니다.",
+      "fact": "OpenAI는 12월 23일 Animating worlds에서 편집 가능한 애니메이션 제작 사례를 공개했습니다. GPT-Ada는 코드와 전문 3D 도구로 캐릭터와 환경, 카메라 동작을 만들며 예술가가 각 요소를 따로 수정할 수 있다고 설명했습니다. Voyager를 통해 선정된 기업과 연구기관에 조기 접근을 제공한다고 밝혔습니다.",
+      "insight": "AP 콘텐츠 실습에는 가상 장면에서 조명과 카메라를 각각 바꿔 의도한 변화만 생기는지 확인하는 과제를 제안합니다.",
+      "action": "공식 조건과 가상 과제의 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-25-story-1.png",
+        "alt": "OpenAI, 편집 가능한 애니메이션 제작 사례 공개 주제의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source": "OpenAI",
+      "published": "2026-12-22",
+      "title": "ChatGPT for Financial Services, 기업 선별과 검색 업데이트",
+      "summary": "OpenAI는 금융 자료를 찾아 비교하는 업무용 기능을 소개했습니다.",
+      "fact": "OpenAI는 12월 22일 ChatGPT for Financial Services 업데이트를 발표했습니다. 기업 선별 도구와 금융 검색을 개선하고 기존 금융 데이터와 도구를 연결하는 기능을 소개했습니다. 이는 회사가 공개한 기능과 활용 사례입니다.",
+      "insight": "AP 기업 교육에는 가상 회사 자료의 수치와 기준 기간을 원문 페이지와 대조하는 과제를 제안합니다.",
+      "action": "공식 조건과 가상 과제의 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-25-story-2.png",
+        "alt": "ChatGPT for Financial Services, 기업 선별과 검색 업데이트 주제의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "published": "2026-12-22",
+      "title": "OpenAI, 연구 작업의 안전 검토 절차 설명",
+      "summary": "작업을 시작하기 전에 승인된 검토 범위에 포함되는지 확인합니다.",
+      "fact": "OpenAI는 12월 22일 safety case 운영 현황을 공개했습니다. 추론을 포함하는 연구 작업은 승인된 검토 범위에 포함돼야 하며 새 작업이 기존 범위를 벗어나면 수정안이나 새 검토의 승인이 필요하다고 설명했습니다.",
+      "insight": "AP 교육에는 가상 도구 도입의 작업 범위와 결과 확인 담당자를 문서로 정하는 과제를 제안합니다.",
+      "action": "공식 조건과 가상 과제의 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-25-story-3.png",
+        "alt": "OpenAI, 연구 작업의 안전 검토 절차 설명 주제의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "title": "Claude Duet, 모델과 추론 수준 선택 지원",
+      "summary": "이용자가 작업에 사용할 모델과 effort 수준을 고를 수 있습니다.",
+      "fact": "Anthropic은 12월 21일 Claude Duet에서 모델과 effort 수준을 선택할 수 있다고 안내했습니다. Pro, Max, Ultra 플랜과 조직이 허용하는 Team 플랜을 대상으로 합니다.",
+      "insight": "AP 웹 실습에는 같은 가상 수정 과제에서 설정과 처리 시간, 재작업 횟수를 함께 기록하는 과제를 제안합니다.",
+      "action": "공식 조건과 가상 과제의 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-25-story-4.png",
+        "alt": "Claude Duet, 모델과 추론 수준 선택 지원 주제의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    },
+    {
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Anthropic",
+      "published": "2026-12-21",
+      "title": "Claude Opus 5.6, 기업 데이터 보존 조건 안내",
+      "summary": "Anthropic은 기업 고객의 데이터 보존 방식을 설명했습니다.",
+      "fact": "Anthropic은 12월 21일 Claude Opus 5.6의 기업 데이터 보존 조건을 안내했습니다. 기업은 모델에 적용되는 보존 방식과 이용 조건을 확인할 수 있습니다. 안내문은 소비자 플랜의 조건에는 변경이 없다고 설명했습니다.",
+      "insight": "AP 기업 교육에는 가상 도입 사례의 보존 기간과 삭제 절차를 계약 자료와 대조하는 과제를 제안합니다.",
+      "action": "공식 조건과 가상 과제의 결과를 확인합니다.",
+      "image": {
+        "path": "/img/newsletter/2026-12-25-story-5.png",
+        "alt": "Claude Opus 5.6, 기업 데이터 보존 조건 안내 주제의 가상 편집 그림",
+        "caption": "AI 제작 · 편집 일러스트 · 실제 제품 화면 아님"
+      }
+    }
+  ]
+}
