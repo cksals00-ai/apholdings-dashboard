@@ -244,7 +244,7 @@
     },
     "en/entertainment/index.html": {
       "route": "/en/entertainment/",
-      "reviewedGitBlob": "4c31f26f702b1b01f03661cc1cc9d3e422d227ce"
+      "reviewedGitBlob": "43bd38b87f38b8a215d2fe4c436821b2d13285d1"
     },
     "en/intelligence/index.html": {
       "route": "/en/intelligence/",
@@ -672,7 +672,7 @@
     },
     "ko/entertainment/index.html": {
       "route": "/ko/entertainment/",
-      "reviewedGitBlob": "aab7129d167432afea7c1a5cbd10b14e7df02c0c"
+      "reviewedGitBlob": "e7c677eca213f9143c0a2d97d22a7b894c5a10d4"
     },
     "ko/intelligence/index.html": {
       "route": "/ko/intelligence/",
