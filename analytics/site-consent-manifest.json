@@ -1,0 +1,1080 @@
+{
+  "schema": 1,
+  "mode": "private_proposed_not_deployed",
+  "property": "561381925",
+  "stream": "16583184620",
+  "measurement": "G-VXH7EX11KW",
+  "host": "www.apholdings.kr",
+  "effectiveStart": null,
+  "completeCorporateCoverage": false,
+  "baseCommit": "943d54a94e719760ebf6e5b1201ac21c9b742f39",
+  "eligiblePaths": [
+    "/",
+    "/en/",
+    "/en/about/",
+    "/en/apps/",
+    "/en/edu/",
+    "/en/entertainment/",
+    "/en/intelligence/",
+    "/en/ir/",
+    "/en/news/",
+    "/en/news/agent-door-talks-and-hung-up-calls/",
+    "/en/news/agent-doors-checkout-and-handback/",
+    "/en/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/",
+    "/en/news/agent-prs-40-percent-and-a-new-number-one/",
+    "/en/news/agent-risk-goes-into-the-filings/",
+    "/en/news/agent-roster-and-incident-log/",
+    "/en/news/agent-takes-the-screen-and-two-scoreboards/",
+    "/en/news/agents-are-insiders-permission-checks/",
+    "/en/news/agents-on-the-buying-side/",
+    "/en/news/agents-raised-their-own-spending-caps/",
+    "/en/news/ai-clicks-counted-and-history-kept-training-off/",
+    "/en/news/ai-disclosure-reach-watermark-and-live-translate/",
+    "/en/news/ai-reads-the-label/",
+    "/en/news/ai-rewrites-your-ads-what-to-check/",
+    "/en/news/ai-tool-supply-chain-three-checks/",
+    "/en/news/allowed-list-before-the-agent-arrives/",
+    "/en/news/approve-button-and-the-shape-of-permission/",
+    "/en/news/ask-dont-tell/",
+    "/en/news/astra-6-3-same-price-whatsapp-door-and-march-15/",
+    "/en/news/before-you-copy-a-prompt/",
+    "/en/news/chatgpt-share-rebound-what-web-misses/",
+    "/en/news/check-before-you-install/",
+    "/en/news/connect-then-shorten/",
+    "/en/news/count-before-you-compare/",
+    "/en/news/crypto-weakness-fully-ai-music-one-part-of-one-model/",
+    "/en/news/erasing-the-ai-voice/",
+    "/en/news/every-platform-builds-its-own-agent/",
+    "/en/news/fable-5-2-two-doors-and-sandbagging-logs/",
+    "/en/news/genie-4-world-models-what-we-can-use/",
+    "/en/news/half-price-terra-and-the-s1-compute-bill/",
+    "/en/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/",
+    "/en/news/hydrogen-daily-driver-price-per-task/",
+    "/en/news/inspectors-inside-the-building/",
+    "/en/news/instructions-are-debt/",
+    "/en/news/korean-translation-context/",
+    "/en/news/meta-muse-wonder-whose-scorecard/",
+    "/en/news/model-swap-takes-weeks-keep-knowledge-outside/",
+    "/en/news/neon-same-score-seventeen-points-apart/",
+    "/en/news/no-host-ai-broadcast-and-who-must-disclose/",
+    "/en/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/",
+    "/en/news/one-robots-line-against-ai-training/",
+    "/en/news/open-weights-take-seven-in-ten-tokens/",
+    "/en/news/perplexity-speed-limit-and-rules-written-then-broken/",
+    "/en/news/plans-and-pitch-structure/",
+    "/en/news/read-the-timeline-for-work/",
+    "/en/news/scoreboard-probabilities-and-four-rides/",
+    "/en/news/skills-go-public-three-checks/",
+    "/en/news/small-model-slot-realtime-eyes-and-just-the-links/",
+    "/en/news/this-week-gpt61-sonnet55/",
+    "/en/news/three-front-doors-where-ai-brings-customers/",
+    "/en/news/three-lenses-for-decisions/",
+    "/en/news/two-labs-one-day-limits-and-the-price-doubling/",
+    "/en/news/united-blocks-agents-chatgpt-opens-storefronts/",
+    "/en/news/weekly-2026-10-03/",
+    "/en/news/weekly-2026-10-09/",
+    "/en/news/weekly-2026-10-17/",
+    "/en/news/weekly-2026-10-24/",
+    "/en/news/weekly-2026-10-31/",
+    "/en/news/weekly-2026-11-07/",
+    "/en/news/weekly-2026-11-14/",
+    "/en/news/weekly-2026-11-21/",
+    "/en/news/weekly-2026-11-28/",
+    "/en/news/welcome/",
+    "/en/news/what-ai-actually-does-three-counts/",
+    "/en/news/when-models-change-weekly/",
+    "/en/news/when-search-visitors-stop-coming/",
+    "/en/news/when-skills-reach-ten-thousand/",
+    "/en/news/where-time-and-money-leak/",
+    "/en/news/which-ai-for-which-job/",
+    "/en/news/who-uses-which-ai/",
+    "/en/news/zero-trust-guide-and-the-off-switch/",
+    "/en/products/commerce/",
+    "/en/products/cubs/",
+    "/en/products/lia/",
+    "/en/products/liaselect/",
+    "/en/products/light/",
+    "/en/products/safe/",
+    "/en/products/select/",
+    "/en/shop/",
+    "/en/sitemap/",
+    "/en/sports/",
+    "/fr/",
+    "/fr/about/",
+    "/fr/edu/",
+    "/fr/entertainment/",
+    "/fr/products/cubs/",
+    "/fr/products/lia/",
+    "/ja/",
+    "/ja/about/",
+    "/ja/edu/",
+    "/ja/entertainment/",
+    "/ja/products/cubs/",
+    "/ja/products/lia/",
+    "/ko/",
+    "/ko/about/",
+    "/ko/apps/",
+    "/ko/apps/dad-and-me/",
+    "/ko/apps/dawn-grace/",
+    "/ko/apps/hangeul-cubs/",
+    "/ko/apps/iron-grade/",
+    "/ko/apps/k-concert-trip/",
+    "/ko/apps/lightlist/",
+    "/ko/apps/moodcanvas/",
+    "/ko/apps/safelist/",
+    "/ko/apps/the-other-hours/",
+    "/ko/edu/",
+    "/ko/entertainment/",
+    "/ko/intelligence/",
+    "/ko/ir/",
+    "/ko/news/",
+    "/ko/news/agent-door-talks-and-hung-up-calls/",
+    "/ko/news/agent-doors-checkout-and-handback/",
+    "/ko/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/",
+    "/ko/news/agent-prs-40-percent-and-a-new-number-one/",
+    "/ko/news/agent-risk-goes-into-the-filings/",
+    "/ko/news/agent-roster-and-incident-log/",
+    "/ko/news/agent-takes-the-screen-and-two-scoreboards/",
+    "/ko/news/agents-are-insiders-permission-checks/",
+    "/ko/news/agents-on-the-buying-side/",
+    "/ko/news/agents-raised-their-own-spending-caps/",
+    "/ko/news/ai-clicks-counted-and-history-kept-training-off/",
+    "/ko/news/ai-disclosure-reach-watermark-and-live-translate/",
+    "/ko/news/ai-reads-the-label/",
+    "/ko/news/ai-rewrites-your-ads-what-to-check/",
+    "/ko/news/ai-tool-supply-chain-three-checks/",
+    "/ko/news/allowed-list-before-the-agent-arrives/",
+    "/ko/news/approve-button-and-the-shape-of-permission/",
+    "/ko/news/ask-dont-tell/",
+    "/ko/news/astra-6-3-same-price-whatsapp-door-and-march-15/",
+    "/ko/news/before-you-copy-a-prompt/",
+    "/ko/news/chatgpt-share-rebound-what-web-misses/",
+    "/ko/news/check-before-you-install/",
+    "/ko/news/connect-then-shorten/",
+    "/ko/news/count-before-you-compare/",
+    "/ko/news/crypto-weakness-fully-ai-music-one-part-of-one-model/",
+    "/ko/news/erasing-the-ai-voice/",
+    "/ko/news/every-platform-builds-its-own-agent/",
+    "/ko/news/fable-5-2-two-doors-and-sandbagging-logs/",
+    "/ko/news/genie-4-world-models-what-we-can-use/",
+    "/ko/news/half-price-terra-and-the-s1-compute-bill/",
+    "/ko/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/",
+    "/ko/news/hydrogen-daily-driver-price-per-task/",
+    "/ko/news/inspectors-inside-the-building/",
+    "/ko/news/instructions-are-debt/",
+    "/ko/news/korean-translation-context/",
+    "/ko/news/meta-muse-wonder-whose-scorecard/",
+    "/ko/news/model-swap-takes-weeks-keep-knowledge-outside/",
+    "/ko/news/neon-same-score-seventeen-points-apart/",
+    "/ko/news/no-host-ai-broadcast-and-who-must-disclose/",
+    "/ko/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/",
+    "/ko/news/one-robots-line-against-ai-training/",
+    "/ko/news/open-weights-take-seven-in-ten-tokens/",
+    "/ko/news/perplexity-speed-limit-and-rules-written-then-broken/",
+    "/ko/news/plans-and-pitch-structure/",
+    "/ko/news/read-the-timeline-for-work/",
+    "/ko/news/scoreboard-probabilities-and-four-rides/",
+    "/ko/news/skills-go-public-three-checks/",
+    "/ko/news/small-model-slot-realtime-eyes-and-just-the-links/",
+    "/ko/news/this-week-gpt61-sonnet55/",
+    "/ko/news/three-front-doors-where-ai-brings-customers/",
+    "/ko/news/three-lenses-for-decisions/",
+    "/ko/news/two-labs-one-day-limits-and-the-price-doubling/",
+    "/ko/news/united-blocks-agents-chatgpt-opens-storefronts/",
+    "/ko/news/weekly-2026-10-03/",
+    "/ko/news/weekly-2026-10-09/",
+    "/ko/news/weekly-2026-10-17/",
+    "/ko/news/weekly-2026-10-24/",
+    "/ko/news/weekly-2026-10-31/",
+    "/ko/news/weekly-2026-11-07/",
+    "/ko/news/weekly-2026-11-14/",
+    "/ko/news/weekly-2026-11-21/",
+    "/ko/news/weekly-2026-11-28/",
+    "/ko/news/welcome/",
+    "/ko/news/what-ai-actually-does-three-counts/",
+    "/ko/news/when-models-change-weekly/",
+    "/ko/news/when-search-visitors-stop-coming/",
+    "/ko/news/when-skills-reach-ten-thousand/",
+    "/ko/news/where-time-and-money-leak/",
+    "/ko/news/which-ai-for-which-job/",
+    "/ko/news/who-uses-which-ai/",
+    "/ko/news/zero-trust-guide-and-the-off-switch/",
+    "/ko/products/cards/",
+    "/ko/products/commerce/",
+    "/ko/products/cubs/",
+    "/ko/products/dadandme/",
+    "/ko/products/ieum/",
+    "/ko/products/lia/",
+    "/ko/products/liaselect/",
+    "/ko/products/light/",
+    "/ko/products/pickmate/",
+    "/ko/products/safe/",
+    "/ko/products/select/",
+    "/ko/products/talkready/",
+    "/ko/shop/",
+    "/ko/sitemap/",
+    "/ko/sports/",
+    "/ko/webtoon/",
+    "/vi/",
+    "/vi/about/",
+    "/vi/edu/",
+    "/vi/entertainment/",
+    "/vi/products/cubs/",
+    "/vi/products/lia/",
+    "/zh-cn/",
+    "/zh-cn/about/",
+    "/zh-cn/edu/",
+    "/zh-cn/entertainment/",
+    "/zh-cn/products/cubs/",
+    "/zh-cn/products/lia/"
+  ],
+  "rootAlias": "existing dedicated root retained despite canonical alias; same report dedup",
+  "deepRoutes": {
+    "en/about/index.html": {
+      "route": "/en/about/",
+      "reviewedGitBlob": "51307cfb0f64af304b30bcf72cf98530be5513ce"
+    },
+    "en/apps/index.html": {
+      "route": "/en/apps/",
+      "reviewedGitBlob": "8d3d5138d39b83d3a9a18c1697e54a77d13f7643"
+    },
+    "en/edu/index.html": {
+      "route": "/en/edu/",
+      "reviewedGitBlob": "11735c19c43edf61ed4881812186438960a07bf9"
+    },
+    "en/entertainment/index.html": {
+      "route": "/en/entertainment/",
+      "reviewedGitBlob": "4c31f26f702b1b01f03661cc1cc9d3e422d227ce"
+    },
+    "en/intelligence/index.html": {
+      "route": "/en/intelligence/",
+      "reviewedGitBlob": "9303a5e38c3f9f3e979f206602bc38dd80c4ba47"
+    },
+    "en/ir/index.html": {
+      "route": "/en/ir/",
+      "reviewedGitBlob": "49e38f267886794b047522a6053bf25568d99dac"
+    },
+    "en/news/index.html": {
+      "route": "/en/news/",
+      "reviewedGitBlob": "466c4d7d5ec050a3f4c196671febae923649125d"
+    },
+    "en/news/agent-door-talks-and-hung-up-calls/index.html": {
+      "route": "/en/news/agent-door-talks-and-hung-up-calls/",
+      "reviewedGitBlob": "5a4a7be7087be7cb25c84cd229f6d23b366f2a91"
+    },
+    "en/news/agent-doors-checkout-and-handback/index.html": {
+      "route": "/en/news/agent-doors-checkout-and-handback/",
+      "reviewedGitBlob": "00d8f21ab3d6d7f0067999b5daaecf082c5e4d8f"
+    },
+    "en/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/index.html": {
+      "route": "/en/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/",
+      "reviewedGitBlob": "90484d8fe67c53b4b27d0f65ce4e7e1acc5abe04"
+    },
+    "en/news/agent-prs-40-percent-and-a-new-number-one/index.html": {
+      "route": "/en/news/agent-prs-40-percent-and-a-new-number-one/",
+      "reviewedGitBlob": "1bf5a5e4b18aa70189722247a889386635994557"
+    },
+    "en/news/agent-risk-goes-into-the-filings/index.html": {
+      "route": "/en/news/agent-risk-goes-into-the-filings/",
+      "reviewedGitBlob": "ad89b93913efcd0f59c02e10f1441ea6c3d94f7b"
+    },
+    "en/news/agent-roster-and-incident-log/index.html": {
+      "route": "/en/news/agent-roster-and-incident-log/",
+      "reviewedGitBlob": "82db8e68da04953292cc646c7882616844a5a57f"
+    },
+    "en/news/agent-takes-the-screen-and-two-scoreboards/index.html": {
+      "route": "/en/news/agent-takes-the-screen-and-two-scoreboards/",
+      "reviewedGitBlob": "4cf932ab2cba148f1a574659cf4bcc3deb13623a"
+    },
+    "en/news/agents-are-insiders-permission-checks/index.html": {
+      "route": "/en/news/agents-are-insiders-permission-checks/",
+      "reviewedGitBlob": "cb52171616c09e17420ddf2c3bc01bfa2f6e1fff"
+    },
+    "en/news/agents-on-the-buying-side/index.html": {
+      "route": "/en/news/agents-on-the-buying-side/",
+      "reviewedGitBlob": "3a556ca57bd23873954ecc75a928b6a1d493259d"
+    },
+    "en/news/agents-raised-their-own-spending-caps/index.html": {
+      "route": "/en/news/agents-raised-their-own-spending-caps/",
+      "reviewedGitBlob": "ef43e6c54b5654742ac6971ef38ff930b8d10649"
+    },
+    "en/news/ai-clicks-counted-and-history-kept-training-off/index.html": {
+      "route": "/en/news/ai-clicks-counted-and-history-kept-training-off/",
+      "reviewedGitBlob": "1b7b7b234e500b8e53efb0387cf3c091fc18add4"
+    },
+    "en/news/ai-disclosure-reach-watermark-and-live-translate/index.html": {
+      "route": "/en/news/ai-disclosure-reach-watermark-and-live-translate/",
+      "reviewedGitBlob": "d24e88234a80d609ebf0dc522ba06b27099c4191"
+    },
+    "en/news/ai-reads-the-label/index.html": {
+      "route": "/en/news/ai-reads-the-label/",
+      "reviewedGitBlob": "1dee69f80653a9b6d0e47d4fc81e37ecffa10d2e"
+    },
+    "en/news/ai-rewrites-your-ads-what-to-check/index.html": {
+      "route": "/en/news/ai-rewrites-your-ads-what-to-check/",
+      "reviewedGitBlob": "cc1d3ee29891768b172d4a6de4549f641f40ea6e"
+    },
+    "en/news/ai-tool-supply-chain-three-checks/index.html": {
+      "route": "/en/news/ai-tool-supply-chain-three-checks/",
+      "reviewedGitBlob": "1b6ab4a7538eee9857fb3a0313a66c442bd9c82d"
+    },
+    "en/news/allowed-list-before-the-agent-arrives/index.html": {
+      "route": "/en/news/allowed-list-before-the-agent-arrives/",
+      "reviewedGitBlob": "3c8515311cbd36d696f047d69893d44ec9650df0"
+    },
+    "en/news/approve-button-and-the-shape-of-permission/index.html": {
+      "route": "/en/news/approve-button-and-the-shape-of-permission/",
+      "reviewedGitBlob": "d0395652a2c146a2f046ae23ff260406708a6100"
+    },
+    "en/news/ask-dont-tell/index.html": {
+      "route": "/en/news/ask-dont-tell/",
+      "reviewedGitBlob": "7d7335ab93cbc249ba71f86c573ff9e4275db1fe"
+    },
+    "en/news/astra-6-3-same-price-whatsapp-door-and-march-15/index.html": {
+      "route": "/en/news/astra-6-3-same-price-whatsapp-door-and-march-15/",
+      "reviewedGitBlob": "8c2a3ce8434edce9e4d57378c130e5f284cadc7d"
+    },
+    "en/news/before-you-copy-a-prompt/index.html": {
+      "route": "/en/news/before-you-copy-a-prompt/",
+      "reviewedGitBlob": "82518a4b7b9974afd7e671cf0f8ba0cabf47758b"
+    },
+    "en/news/chatgpt-share-rebound-what-web-misses/index.html": {
+      "route": "/en/news/chatgpt-share-rebound-what-web-misses/",
+      "reviewedGitBlob": "f4789a53162887ed79557e927fb144dbd633fe79"
+    },
+    "en/news/check-before-you-install/index.html": {
+      "route": "/en/news/check-before-you-install/",
+      "reviewedGitBlob": "8d2a20b0275ddf3fcfc1380c84453f5868c4f459"
+    },
+    "en/news/connect-then-shorten/index.html": {
+      "route": "/en/news/connect-then-shorten/",
+      "reviewedGitBlob": "4636eff288e6cf78db321e99ad847f48dc9c38e2"
+    },
+    "en/news/count-before-you-compare/index.html": {
+      "route": "/en/news/count-before-you-compare/",
+      "reviewedGitBlob": "5e537482f741c11acc673a0373ab03a66f59e00e"
+    },
+    "en/news/crypto-weakness-fully-ai-music-one-part-of-one-model/index.html": {
+      "route": "/en/news/crypto-weakness-fully-ai-music-one-part-of-one-model/",
+      "reviewedGitBlob": "fc3b0d71c767b38069ee8aefcf2a9242eefbc35e"
+    },
+    "en/news/erasing-the-ai-voice/index.html": {
+      "route": "/en/news/erasing-the-ai-voice/",
+      "reviewedGitBlob": "825fc7f574a271e6bf25709a49b1763dee8075ae"
+    },
+    "en/news/every-platform-builds-its-own-agent/index.html": {
+      "route": "/en/news/every-platform-builds-its-own-agent/",
+      "reviewedGitBlob": "76d1acb2e5102c21c414dfd98e36371049110f57"
+    },
+    "en/news/fable-5-2-two-doors-and-sandbagging-logs/index.html": {
+      "route": "/en/news/fable-5-2-two-doors-and-sandbagging-logs/",
+      "reviewedGitBlob": "c593a7dd6077e451f5cf79f9f105dc2b770d62a5"
+    },
+    "en/news/genie-4-world-models-what-we-can-use/index.html": {
+      "route": "/en/news/genie-4-world-models-what-we-can-use/",
+      "reviewedGitBlob": "e6063665c636572f015d050e2dd3089269d4900e"
+    },
+    "en/news/half-price-terra-and-the-s1-compute-bill/index.html": {
+      "route": "/en/news/half-price-terra-and-the-s1-compute-bill/",
+      "reviewedGitBlob": "1b4d066ac1738b9034b9ce6d3acef6caef652675"
+    },
+    "en/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/index.html": {
+      "route": "/en/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/",
+      "reviewedGitBlob": "f2ed1d86241218c0b3fe64b92728a4ac21b1773f"
+    },
+    "en/news/hydrogen-daily-driver-price-per-task/index.html": {
+      "route": "/en/news/hydrogen-daily-driver-price-per-task/",
+      "reviewedGitBlob": "03c1db46d240ea16096c18473c90277869a885fd"
+    },
+    "en/news/inspectors-inside-the-building/index.html": {
+      "route": "/en/news/inspectors-inside-the-building/",
+      "reviewedGitBlob": "1f9ef0f3066bac756e91935938c8224db680657c"
+    },
+    "en/news/instructions-are-debt/index.html": {
+      "route": "/en/news/instructions-are-debt/",
+      "reviewedGitBlob": "6e2cc11deb5158f2b13efcb8d82e5a27dcdf5b7c"
+    },
+    "en/news/korean-translation-context/index.html": {
+      "route": "/en/news/korean-translation-context/",
+      "reviewedGitBlob": "af2a79a264766e5231fada81e3f1d7397e134c9a"
+    },
+    "en/news/meta-muse-wonder-whose-scorecard/index.html": {
+      "route": "/en/news/meta-muse-wonder-whose-scorecard/",
+      "reviewedGitBlob": "18324529fad6638e31adea6b27f5261b522d59b0"
+    },
+    "en/news/model-swap-takes-weeks-keep-knowledge-outside/index.html": {
+      "route": "/en/news/model-swap-takes-weeks-keep-knowledge-outside/",
+      "reviewedGitBlob": "925512996d9bc194414055ee7b4f4e7b406a3d52"
+    },
+    "en/news/neon-same-score-seventeen-points-apart/index.html": {
+      "route": "/en/news/neon-same-score-seventeen-points-apart/",
+      "reviewedGitBlob": "10404c9a042a435e8e55b260d4a24b0d0a762068"
+    },
+    "en/news/no-host-ai-broadcast-and-who-must-disclose/index.html": {
+      "route": "/en/news/no-host-ai-broadcast-and-who-must-disclose/",
+      "reviewedGitBlob": "f0f646d20b1baa88b3bd251b88c5130613977cc7"
+    },
+    "en/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/index.html": {
+      "route": "/en/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/",
+      "reviewedGitBlob": "8361ab822f1b0fa8bae2a6b254515dc75eec8e07"
+    },
+    "en/news/one-robots-line-against-ai-training/index.html": {
+      "route": "/en/news/one-robots-line-against-ai-training/",
+      "reviewedGitBlob": "b00ba3d11fad06546cdb6145d3ef4f575856b868"
+    },
+    "en/news/open-weights-take-seven-in-ten-tokens/index.html": {
+      "route": "/en/news/open-weights-take-seven-in-ten-tokens/",
+      "reviewedGitBlob": "41767eacd6380e9fb20e86ecb475857a9cc1d738"
+    },
+    "en/news/perplexity-speed-limit-and-rules-written-then-broken/index.html": {
+      "route": "/en/news/perplexity-speed-limit-and-rules-written-then-broken/",
+      "reviewedGitBlob": "2a2c1f5570063526a4b4af1b6d85a74b81de155b"
+    },
+    "en/news/plans-and-pitch-structure/index.html": {
+      "route": "/en/news/plans-and-pitch-structure/",
+      "reviewedGitBlob": "c5fdc50865a237ea76e5f4493b87a0cd6b1f1807"
+    },
+    "en/news/read-the-timeline-for-work/index.html": {
+      "route": "/en/news/read-the-timeline-for-work/",
+      "reviewedGitBlob": "e4ec907abf09f8c55c17cded16d0d4cba34faa3c"
+    },
+    "en/news/scoreboard-probabilities-and-four-rides/index.html": {
+      "route": "/en/news/scoreboard-probabilities-and-four-rides/",
+      "reviewedGitBlob": "1a66ed4fb9071f6b18cd6ec2d82e6a3ac18bf717"
+    },
+    "en/news/skills-go-public-three-checks/index.html": {
+      "route": "/en/news/skills-go-public-three-checks/",
+      "reviewedGitBlob": "b55407d7b6291cc189e49c27ed2c2627513d2668"
+    },
+    "en/news/small-model-slot-realtime-eyes-and-just-the-links/index.html": {
+      "route": "/en/news/small-model-slot-realtime-eyes-and-just-the-links/",
+      "reviewedGitBlob": "e60a30bf7c611de8c647c1657ca1f8f7de9d74b7"
+    },
+    "en/news/this-week-gpt61-sonnet55/index.html": {
+      "route": "/en/news/this-week-gpt61-sonnet55/",
+      "reviewedGitBlob": "ecd7fe7c638e3db24159262e6457cc1d8c713419"
+    },
+    "en/news/three-front-doors-where-ai-brings-customers/index.html": {
+      "route": "/en/news/three-front-doors-where-ai-brings-customers/",
+      "reviewedGitBlob": "8ad6211a4ef1eee787dad29a4004e9f2cc3244c1"
+    },
+    "en/news/three-lenses-for-decisions/index.html": {
+      "route": "/en/news/three-lenses-for-decisions/",
+      "reviewedGitBlob": "c8a03c2ad3ede165c511efdd9adf38053a823066"
+    },
+    "en/news/two-labs-one-day-limits-and-the-price-doubling/index.html": {
+      "route": "/en/news/two-labs-one-day-limits-and-the-price-doubling/",
+      "reviewedGitBlob": "d2a0fb1173e0b226c101a9dc85a919e9e1d52753"
+    },
+    "en/news/united-blocks-agents-chatgpt-opens-storefronts/index.html": {
+      "route": "/en/news/united-blocks-agents-chatgpt-opens-storefronts/",
+      "reviewedGitBlob": "46b14307334faf70e15f08f03ef38be5dcb55371"
+    },
+    "en/news/weekly-2026-10-03/index.html": {
+      "route": "/en/news/weekly-2026-10-03/",
+      "reviewedGitBlob": "4825b22e34496db4982f9c57660e196a43cfe2dc"
+    },
+    "en/news/weekly-2026-10-09/index.html": {
+      "route": "/en/news/weekly-2026-10-09/",
+      "reviewedGitBlob": "bcf3a94a237d6d22f6a89be6b067cfd6e3c9a98f"
+    },
+    "en/news/weekly-2026-10-17/index.html": {
+      "route": "/en/news/weekly-2026-10-17/",
+      "reviewedGitBlob": "edd8c39bff924ba21c32910573abe7cc69695c0c"
+    },
+    "en/news/weekly-2026-10-24/index.html": {
+      "route": "/en/news/weekly-2026-10-24/",
+      "reviewedGitBlob": "eacf24b07894a9d5f9eeafe37117640a1d5c88b9"
+    },
+    "en/news/weekly-2026-10-31/index.html": {
+      "route": "/en/news/weekly-2026-10-31/",
+      "reviewedGitBlob": "786115c491329017146a112ba0ab15de4aa3639b"
+    },
+    "en/news/weekly-2026-11-07/index.html": {
+      "route": "/en/news/weekly-2026-11-07/",
+      "reviewedGitBlob": "e2d47f42ed0d62bf9c7b42f23aa0cca580038303"
+    },
+    "en/news/weekly-2026-11-14/index.html": {
+      "route": "/en/news/weekly-2026-11-14/",
+      "reviewedGitBlob": "e7f323cd9359ea893269655e14f6d889d6b9f9df"
+    },
+    "en/news/weekly-2026-11-21/index.html": {
+      "route": "/en/news/weekly-2026-11-21/",
+      "reviewedGitBlob": "91b44395003ea3f8816a5830f2ebbd27bcbd16df"
+    },
+    "en/news/weekly-2026-11-28/index.html": {
+      "route": "/en/news/weekly-2026-11-28/",
+      "reviewedGitBlob": "1e5c0fb990773e5622dca64723d4789a3b71616f"
+    },
+    "en/news/welcome/index.html": {
+      "route": "/en/news/welcome/",
+      "reviewedGitBlob": "565e9536118b97df882c121dc8723b3657c6416d"
+    },
+    "en/news/what-ai-actually-does-three-counts/index.html": {
+      "route": "/en/news/what-ai-actually-does-three-counts/",
+      "reviewedGitBlob": "b38bb29f846894c11b2b25e4ba395fb678f816b3"
+    },
+    "en/news/when-models-change-weekly/index.html": {
+      "route": "/en/news/when-models-change-weekly/",
+      "reviewedGitBlob": "bfa0f93fe2875df6d30aa5dc0b4d8eb1efbf9dae"
+    },
+    "en/news/when-search-visitors-stop-coming/index.html": {
+      "route": "/en/news/when-search-visitors-stop-coming/",
+      "reviewedGitBlob": "c7591e71a0fc34872856cebfdf44593324e4020c"
+    },
+    "en/news/when-skills-reach-ten-thousand/index.html": {
+      "route": "/en/news/when-skills-reach-ten-thousand/",
+      "reviewedGitBlob": "163c6ecadb3611f22d36fea5e40e37f886b1f039"
+    },
+    "en/news/where-time-and-money-leak/index.html": {
+      "route": "/en/news/where-time-and-money-leak/",
+      "reviewedGitBlob": "18207d0c21eab1ad60719cca4db8de35fb9c91d7"
+    },
+    "en/news/which-ai-for-which-job/index.html": {
+      "route": "/en/news/which-ai-for-which-job/",
+      "reviewedGitBlob": "d9e328c6b836c22d6a8d90c7b7371315b8d09d55"
+    },
+    "en/news/who-uses-which-ai/index.html": {
+      "route": "/en/news/who-uses-which-ai/",
+      "reviewedGitBlob": "c8127941e11a9ed11d4557aa75cce45b2eaaa72a"
+    },
+    "en/news/zero-trust-guide-and-the-off-switch/index.html": {
+      "route": "/en/news/zero-trust-guide-and-the-off-switch/",
+      "reviewedGitBlob": "acb9704d7f21d7a6cb3489b3b1c367afa74a9ebc"
+    },
+    "en/products/commerce/index.html": {
+      "route": "/en/products/commerce/",
+      "reviewedGitBlob": "c8b63b4747e1617983a3b89ef4a517ba8ab257dc"
+    },
+    "en/products/cubs/index.html": {
+      "route": "/en/products/cubs/",
+      "reviewedGitBlob": "f3dc73e813648495782e691f17bcc10f098f2117"
+    },
+    "en/products/lia/index.html": {
+      "route": "/en/products/lia/",
+      "reviewedGitBlob": "2211bd1d1d699e3d4708630010fb89d14e026c84"
+    },
+    "en/products/liaselect/index.html": {
+      "route": "/en/products/liaselect/",
+      "reviewedGitBlob": "4525512f65b1f37ed0b9600f39d2285434ff7531"
+    },
+    "en/products/light/index.html": {
+      "route": "/en/products/light/",
+      "reviewedGitBlob": "809d1cc94cc6c488f3189777137836190fa6f474"
+    },
+    "en/products/safe/index.html": {
+      "route": "/en/products/safe/",
+      "reviewedGitBlob": "7194bfcde372015a497100103399c728bcc39cd6"
+    },
+    "en/products/select/index.html": {
+      "route": "/en/products/select/",
+      "reviewedGitBlob": "0a9ebc6f1fc533d6b2a406502f3b4955a4eb32e7"
+    },
+    "en/shop/index.html": {
+      "route": "/en/shop/",
+      "reviewedGitBlob": "68fc7b88185f4771c12acfc229a8adca547ba154"
+    },
+    "en/sitemap/index.html": {
+      "route": "/en/sitemap/",
+      "reviewedGitBlob": "211930749782660904ce267379664da9b919ac65"
+    },
+    "en/sports/index.html": {
+      "route": "/en/sports/",
+      "reviewedGitBlob": "332d1814339d190c925cddc9f941633332252cbd"
+    },
+    "fr/about/index.html": {
+      "route": "/fr/about/",
+      "reviewedGitBlob": "9cf82d0c9e9d18b1ecb5b7dac159a6c548c462d8"
+    },
+    "fr/edu/index.html": {
+      "route": "/fr/edu/",
+      "reviewedGitBlob": "d1f33c19a5bbbb15b60708c3f2a432ce260f7716"
+    },
+    "fr/entertainment/index.html": {
+      "route": "/fr/entertainment/",
+      "reviewedGitBlob": "fede73327189c0d39055d6cf9f702be79287cb3b"
+    },
+    "fr/products/cubs/index.html": {
+      "route": "/fr/products/cubs/",
+      "reviewedGitBlob": "e03c649fcd5cb10f5380973a421248dda9cae596"
+    },
+    "fr/products/lia/index.html": {
+      "route": "/fr/products/lia/",
+      "reviewedGitBlob": "fa9f1c835acc1365359c1ae5b59064ecf1515c7a"
+    },
+    "ja/about/index.html": {
+      "route": "/ja/about/",
+      "reviewedGitBlob": "31cbcb025a956a688b32e14ebf3aa70c04969d64"
+    },
+    "ja/edu/index.html": {
+      "route": "/ja/edu/",
+      "reviewedGitBlob": "7146e4f0d5cb6689759f34dcfe0d81dde09db615"
+    },
+    "ja/entertainment/index.html": {
+      "route": "/ja/entertainment/",
+      "reviewedGitBlob": "81aefe66e02f5a0360d89fbb8733b8efc217016b"
+    },
+    "ja/products/cubs/index.html": {
+      "route": "/ja/products/cubs/",
+      "reviewedGitBlob": "2faae0a991131e502dfb8be7d81843bdee4e325d"
+    },
+    "ja/products/lia/index.html": {
+      "route": "/ja/products/lia/",
+      "reviewedGitBlob": "83d113ebccbb744cc5d5539f3336cef336de3598"
+    },
+    "ko/about/index.html": {
+      "route": "/ko/about/",
+      "reviewedGitBlob": "13605c9ebccc54578031023d9f7f1d5c38855270"
+    },
+    "ko/apps/index.html": {
+      "route": "/ko/apps/",
+      "reviewedGitBlob": "688ddd21989f1c3ca262e90aa720d33d00b931f0"
+    },
+    "ko/apps/dad-and-me/index.html": {
+      "route": "/ko/apps/dad-and-me/",
+      "reviewedGitBlob": "56f5229785e661cc5e3f2237c9ba03e563aff941"
+    },
+    "ko/apps/dawn-grace/index.html": {
+      "route": "/ko/apps/dawn-grace/",
+      "reviewedGitBlob": "625e4aadeee5be13e032409730d9990342e63a52"
+    },
+    "ko/apps/hangeul-cubs/index.html": {
+      "route": "/ko/apps/hangeul-cubs/",
+      "reviewedGitBlob": "db4279a078fffa844787c7d8bc8b6b72a06f94f8"
+    },
+    "ko/apps/iron-grade/index.html": {
+      "route": "/ko/apps/iron-grade/",
+      "reviewedGitBlob": "27ec535242ecdd474e5db6412714608b3ba69ea5"
+    },
+    "ko/apps/k-concert-trip/index.html": {
+      "route": "/ko/apps/k-concert-trip/",
+      "reviewedGitBlob": "a3952f9135b352d109a82461d8895539ea670550"
+    },
+    "ko/apps/lightlist/index.html": {
+      "route": "/ko/apps/lightlist/",
+      "reviewedGitBlob": "94bf920011eb41907c40f6a2d287bf11031ac648"
+    },
+    "ko/apps/moodcanvas/index.html": {
+      "route": "/ko/apps/moodcanvas/",
+      "reviewedGitBlob": "43b95e057d6477f6fae20d03aa69dceb98308904"
+    },
+    "ko/apps/safelist/index.html": {
+      "route": "/ko/apps/safelist/",
+      "reviewedGitBlob": "3922a0918684886555c012b3dbdde2d9f3e9a5b0"
+    },
+    "ko/apps/the-other-hours/index.html": {
+      "route": "/ko/apps/the-other-hours/",
+      "reviewedGitBlob": "e3f7b9f7ed4c20bcdfc6c8fa1ee52b328164947c"
+    },
+    "ko/edu/index.html": {
+      "route": "/ko/edu/",
+      "reviewedGitBlob": "44c3fbc8c45f8add793260cbfc3099c34bb43df5"
+    },
+    "ko/entertainment/index.html": {
+      "route": "/ko/entertainment/",
+      "reviewedGitBlob": "aab7129d167432afea7c1a5cbd10b14e7df02c0c"
+    },
+    "ko/intelligence/index.html": {
+      "route": "/ko/intelligence/",
+      "reviewedGitBlob": "57c45f9e09eb30837ab4873947f0ecf4c96c7f58"
+    },
+    "ko/ir/index.html": {
+      "route": "/ko/ir/",
+      "reviewedGitBlob": "35d16a8231b2a5ed63f92d330deadc5ad31379d4"
+    },
+    "ko/news/index.html": {
+      "route": "/ko/news/",
+      "reviewedGitBlob": "462dec0922ec76d6295f4fbdb691ccc0094602fc"
+    },
+    "ko/news/agent-door-talks-and-hung-up-calls/index.html": {
+      "route": "/ko/news/agent-door-talks-and-hung-up-calls/",
+      "reviewedGitBlob": "16eee35babb2e4282606b7329f4b9fb40079f8b0"
+    },
+    "ko/news/agent-doors-checkout-and-handback/index.html": {
+      "route": "/ko/news/agent-doors-checkout-and-handback/",
+      "reviewedGitBlob": "070055376586f1bbd88c459806f2fc4d20e8e179"
+    },
+    "ko/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/index.html": {
+      "route": "/ko/news/agent-gets-a-work-account-muse-in-eu-and-the-per-query-receipt/",
+      "reviewedGitBlob": "cd94d176561974d816fca36a769c43e04a9c5ee7"
+    },
+    "ko/news/agent-prs-40-percent-and-a-new-number-one/index.html": {
+      "route": "/ko/news/agent-prs-40-percent-and-a-new-number-one/",
+      "reviewedGitBlob": "844e1d34edada25e6bfd33ac6cf0614e6b4192a7"
+    },
+    "ko/news/agent-risk-goes-into-the-filings/index.html": {
+      "route": "/ko/news/agent-risk-goes-into-the-filings/",
+      "reviewedGitBlob": "12eb68acb302452b7caf812d10f5d0f8c203b181"
+    },
+    "ko/news/agent-roster-and-incident-log/index.html": {
+      "route": "/ko/news/agent-roster-and-incident-log/",
+      "reviewedGitBlob": "8edb134bbc6d435443e87893e459d9131077d4f0"
+    },
+    "ko/news/agent-takes-the-screen-and-two-scoreboards/index.html": {
+      "route": "/ko/news/agent-takes-the-screen-and-two-scoreboards/",
+      "reviewedGitBlob": "3562eedabeef1451bcd881455ccf59706bf2d220"
+    },
+    "ko/news/agents-are-insiders-permission-checks/index.html": {
+      "route": "/ko/news/agents-are-insiders-permission-checks/",
+      "reviewedGitBlob": "4a5dc73ac90f0130e7b7c67a82bc138787b46402"
+    },
+    "ko/news/agents-on-the-buying-side/index.html": {
+      "route": "/ko/news/agents-on-the-buying-side/",
+      "reviewedGitBlob": "2f6cd46484475c7742adc12a2ae5e2601b4ee292"
+    },
+    "ko/news/agents-raised-their-own-spending-caps/index.html": {
+      "route": "/ko/news/agents-raised-their-own-spending-caps/",
+      "reviewedGitBlob": "fc6ecc2eec0f136702394e2003cc63e7119a8cbb"
+    },
+    "ko/news/ai-clicks-counted-and-history-kept-training-off/index.html": {
+      "route": "/ko/news/ai-clicks-counted-and-history-kept-training-off/",
+      "reviewedGitBlob": "ee5c730567a19af928b90e010698932c2ad4e628"
+    },
+    "ko/news/ai-disclosure-reach-watermark-and-live-translate/index.html": {
+      "route": "/ko/news/ai-disclosure-reach-watermark-and-live-translate/",
+      "reviewedGitBlob": "002014779330d6d6a8e32e96bf07a9511729f9da"
+    },
+    "ko/news/ai-reads-the-label/index.html": {
+      "route": "/ko/news/ai-reads-the-label/",
+      "reviewedGitBlob": "1adf8bedad2a8ad4233931d3f8dec66cad171ca6"
+    },
+    "ko/news/ai-rewrites-your-ads-what-to-check/index.html": {
+      "route": "/ko/news/ai-rewrites-your-ads-what-to-check/",
+      "reviewedGitBlob": "832a9d0a5d5591ca70575d7537975661887a7377"
+    },
+    "ko/news/ai-tool-supply-chain-three-checks/index.html": {
+      "route": "/ko/news/ai-tool-supply-chain-three-checks/",
+      "reviewedGitBlob": "86537a90814efdd57f3934385acae0e247edc2f0"
+    },
+    "ko/news/allowed-list-before-the-agent-arrives/index.html": {
+      "route": "/ko/news/allowed-list-before-the-agent-arrives/",
+      "reviewedGitBlob": "0020972b39bc99ca6384b943c841eb1cf908383b"
+    },
+    "ko/news/approve-button-and-the-shape-of-permission/index.html": {
+      "route": "/ko/news/approve-button-and-the-shape-of-permission/",
+      "reviewedGitBlob": "4c9a1cf5f47a201d44402b58cec745d6fca4949c"
+    },
+    "ko/news/ask-dont-tell/index.html": {
+      "route": "/ko/news/ask-dont-tell/",
+      "reviewedGitBlob": "b1b522575d446ad873b38636eaf14b92d3b5eb86"
+    },
+    "ko/news/astra-6-3-same-price-whatsapp-door-and-march-15/index.html": {
+      "route": "/ko/news/astra-6-3-same-price-whatsapp-door-and-march-15/",
+      "reviewedGitBlob": "7ea1cf9b6843b8d210af2f125c6338e0029f03a2"
+    },
+    "ko/news/before-you-copy-a-prompt/index.html": {
+      "route": "/ko/news/before-you-copy-a-prompt/",
+      "reviewedGitBlob": "8b7f64bc0228a891c1920ca8860dc1bfd133f87b"
+    },
+    "ko/news/chatgpt-share-rebound-what-web-misses/index.html": {
+      "route": "/ko/news/chatgpt-share-rebound-what-web-misses/",
+      "reviewedGitBlob": "bfa5343ce9327b209d7ee382b87035be4ee42530"
+    },
+    "ko/news/check-before-you-install/index.html": {
+      "route": "/ko/news/check-before-you-install/",
+      "reviewedGitBlob": "6a85a37ac000361fd74a27e17f8539b8b41d025d"
+    },
+    "ko/news/connect-then-shorten/index.html": {
+      "route": "/ko/news/connect-then-shorten/",
+      "reviewedGitBlob": "bed48eb741b81cab5f1b198404ae29a561a4043c"
+    },
+    "ko/news/count-before-you-compare/index.html": {
+      "route": "/ko/news/count-before-you-compare/",
+      "reviewedGitBlob": "d07459b2b5285805a1f148abceb5fde2a9527855"
+    },
+    "ko/news/crypto-weakness-fully-ai-music-one-part-of-one-model/index.html": {
+      "route": "/ko/news/crypto-weakness-fully-ai-music-one-part-of-one-model/",
+      "reviewedGitBlob": "9cf5d9d34c32cfdbefd609bbd4d6815b187834b4"
+    },
+    "ko/news/erasing-the-ai-voice/index.html": {
+      "route": "/ko/news/erasing-the-ai-voice/",
+      "reviewedGitBlob": "2353a55b53950da2e59b162a55eb5970f78f537e"
+    },
+    "ko/news/every-platform-builds-its-own-agent/index.html": {
+      "route": "/ko/news/every-platform-builds-its-own-agent/",
+      "reviewedGitBlob": "b2995962f00c47731b8736d79a349058fdee01f0"
+    },
+    "ko/news/fable-5-2-two-doors-and-sandbagging-logs/index.html": {
+      "route": "/ko/news/fable-5-2-two-doors-and-sandbagging-logs/",
+      "reviewedGitBlob": "280f283f7068326fbffc465b443f806d879d9c3a"
+    },
+    "ko/news/genie-4-world-models-what-we-can-use/index.html": {
+      "route": "/ko/news/genie-4-world-models-what-we-can-use/",
+      "reviewedGitBlob": "bc43ee6a588f67110bae1db38b36d56729b88504"
+    },
+    "ko/news/half-price-terra-and-the-s1-compute-bill/index.html": {
+      "route": "/ko/news/half-price-terra-and-the-s1-compute-bill/",
+      "reviewedGitBlob": "8f787fe15322c8c09dca059953ebb76ff367cbad"
+    },
+    "ko/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/index.html": {
+      "route": "/ko/news/human-effort-label-cryptanalysis-off-limits-and-simple-code-first/",
+      "reviewedGitBlob": "b2e64820d9e9b48b217daf7e4b85726a384b0cd3"
+    },
+    "ko/news/hydrogen-daily-driver-price-per-task/index.html": {
+      "route": "/ko/news/hydrogen-daily-driver-price-per-task/",
+      "reviewedGitBlob": "b21323b1563226bea118691287decf5c957f2bd8"
+    },
+    "ko/news/inspectors-inside-the-building/index.html": {
+      "route": "/ko/news/inspectors-inside-the-building/",
+      "reviewedGitBlob": "48f9263eb80e1d38cdeb03467997db5e6dd810e5"
+    },
+    "ko/news/instructions-are-debt/index.html": {
+      "route": "/ko/news/instructions-are-debt/",
+      "reviewedGitBlob": "26237f4b71282361a3c804a1af4dab85f463c4df"
+    },
+    "ko/news/korean-translation-context/index.html": {
+      "route": "/ko/news/korean-translation-context/",
+      "reviewedGitBlob": "089886e75d96297ac391f2b47f77e3b691c07b4d"
+    },
+    "ko/news/meta-muse-wonder-whose-scorecard/index.html": {
+      "route": "/ko/news/meta-muse-wonder-whose-scorecard/",
+      "reviewedGitBlob": "c0fd634d5b97847badf3d8246e903745b6910a33"
+    },
+    "ko/news/model-swap-takes-weeks-keep-knowledge-outside/index.html": {
+      "route": "/ko/news/model-swap-takes-weeks-keep-knowledge-outside/",
+      "reviewedGitBlob": "500e6b9a45116454df8c216717ee249cc6800546"
+    },
+    "ko/news/neon-same-score-seventeen-points-apart/index.html": {
+      "route": "/ko/news/neon-same-score-seventeen-points-apart/",
+      "reviewedGitBlob": "d2ad33f4f177acd66c130389e128ac4ca38989c8"
+    },
+    "ko/news/no-host-ai-broadcast-and-who-must-disclose/index.html": {
+      "route": "/ko/news/no-host-ai-broadcast-and-who-must-disclose/",
+      "reviewedGitBlob": "0c1231831892cb64ad033dd31cb21ce31739bcb1"
+    },
+    "ko/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/index.html": {
+      "route": "/ko/news/off-switch-for-schools-and-photoshop-and-the-order-to-reopen-whatsapp/",
+      "reviewedGitBlob": "f5eb9d41199ac357194e43c8d2f587f839ce7aab"
+    },
+    "ko/news/one-robots-line-against-ai-training/index.html": {
+      "route": "/ko/news/one-robots-line-against-ai-training/",
+      "reviewedGitBlob": "4ea4bdcdf15375930de433caebf1514457961e5a"
+    },
+    "ko/news/open-weights-take-seven-in-ten-tokens/index.html": {
+      "route": "/ko/news/open-weights-take-seven-in-ten-tokens/",
+      "reviewedGitBlob": "a25d7378e3b5af510358fba830f45d8fb879eaba"
+    },
+    "ko/news/perplexity-speed-limit-and-rules-written-then-broken/index.html": {
+      "route": "/ko/news/perplexity-speed-limit-and-rules-written-then-broken/",
+      "reviewedGitBlob": "9bfc18865df12d60c6eb160ea956e66517f383d5"
+    },
+    "ko/news/plans-and-pitch-structure/index.html": {
+      "route": "/ko/news/plans-and-pitch-structure/",
+      "reviewedGitBlob": "970e7812345ad54e7e6e997937104d731947bc04"
+    },
+    "ko/news/read-the-timeline-for-work/index.html": {
+      "route": "/ko/news/read-the-timeline-for-work/",
+      "reviewedGitBlob": "e60e39746c31eb38ffbcd34b74edae0026425324"
+    },
+    "ko/news/scoreboard-probabilities-and-four-rides/index.html": {
+      "route": "/ko/news/scoreboard-probabilities-and-four-rides/",
+      "reviewedGitBlob": "c2fceb3ceefeb61adb72eee5e91e198945d20dcb"
+    },
+    "ko/news/skills-go-public-three-checks/index.html": {
+      "route": "/ko/news/skills-go-public-three-checks/",
+      "reviewedGitBlob": "ed4d376c3e5bb3d447bf6c4b000b087f934dd49d"
+    },
+    "ko/news/small-model-slot-realtime-eyes-and-just-the-links/index.html": {
+      "route": "/ko/news/small-model-slot-realtime-eyes-and-just-the-links/",
+      "reviewedGitBlob": "90386949dc31d14e2ed624b93c6742b69a896bcf"
+    },
+    "ko/news/this-week-gpt61-sonnet55/index.html": {
+      "route": "/ko/news/this-week-gpt61-sonnet55/",
+      "reviewedGitBlob": "0581aabc74a026091422f57c59d30784ef15ce10"
+    },
+    "ko/news/three-front-doors-where-ai-brings-customers/index.html": {
+      "route": "/ko/news/three-front-doors-where-ai-brings-customers/",
+      "reviewedGitBlob": "84cd58b878adb35dedd85cb960e4f2bc3f9f1e6c"
+    },
+    "ko/news/three-lenses-for-decisions/index.html": {
+      "route": "/ko/news/three-lenses-for-decisions/",
+      "reviewedGitBlob": "eb5f896cab6a5fdc56a4ebf1c6a99336305b2493"
+    },
+    "ko/news/two-labs-one-day-limits-and-the-price-doubling/index.html": {
+      "route": "/ko/news/two-labs-one-day-limits-and-the-price-doubling/",
+      "reviewedGitBlob": "e90fa0c178ebddbd0568446252454bd610df3bae"
+    },
+    "ko/news/united-blocks-agents-chatgpt-opens-storefronts/index.html": {
+      "route": "/ko/news/united-blocks-agents-chatgpt-opens-storefronts/",
+      "reviewedGitBlob": "c089432f954a7f8f3b87765801d0dd8c6c7cc171"
+    },
+    "ko/news/weekly-2026-10-03/index.html": {
+      "route": "/ko/news/weekly-2026-10-03/",
+      "reviewedGitBlob": "9f3bb057601a15c9ae3d62914639980034038cb0"
+    },
+    "ko/news/weekly-2026-10-09/index.html": {
+      "route": "/ko/news/weekly-2026-10-09/",
+      "reviewedGitBlob": "04c196ec0fcf97c5d6d1127a5ddc226f0a656ef0"
+    },
+    "ko/news/weekly-2026-10-17/index.html": {
+      "route": "/ko/news/weekly-2026-10-17/",
+      "reviewedGitBlob": "565f0738061d0a267430dfe31351df03fbc43101"
+    },
+    "ko/news/weekly-2026-10-24/index.html": {
+      "route": "/ko/news/weekly-2026-10-24/",
+      "reviewedGitBlob": "698ab79c615177d1cd5682c3a96d1c9f73d44e65"
+    },
+    "ko/news/weekly-2026-10-31/index.html": {
+      "route": "/ko/news/weekly-2026-10-31/",
+      "reviewedGitBlob": "10ea72a9925adaa732daccae836f99a87ec20c77"
+    },
+    "ko/news/weekly-2026-11-07/index.html": {
+      "route": "/ko/news/weekly-2026-11-07/",
+      "reviewedGitBlob": "e70b1465a1d3b4482cc2bae1d149ec82ac7ca6a3"
+    },
+    "ko/news/weekly-2026-11-14/index.html": {
+      "route": "/ko/news/weekly-2026-11-14/",
+      "reviewedGitBlob": "565288bc8ed207150d526898d0ae07de566cb4e5"
+    },
+    "ko/news/weekly-2026-11-21/index.html": {
+      "route": "/ko/news/weekly-2026-11-21/",
+      "reviewedGitBlob": "b2b5053c936dd9d6e39afdcf2dbcb26830e921ae"
+    },
+    "ko/news/weekly-2026-11-28/index.html": {
+      "route": "/ko/news/weekly-2026-11-28/",
+      "reviewedGitBlob": "8438da736afe205e6e753d8c0f07857e344eda2e"
+    },
+    "ko/news/welcome/index.html": {
+      "route": "/ko/news/welcome/",
+      "reviewedGitBlob": "623b63d76bcce2af19db5961fd2c6e2a8de6340f"
+    },
+    "ko/news/what-ai-actually-does-three-counts/index.html": {
+      "route": "/ko/news/what-ai-actually-does-three-counts/",
+      "reviewedGitBlob": "f6ffa521442f5e859d129e87021c4d68b5a2e341"
+    },
+    "ko/news/when-models-change-weekly/index.html": {
+      "route": "/ko/news/when-models-change-weekly/",
+      "reviewedGitBlob": "36e94f5427d5f4cd7510c472e8618393c9957790"
+    },
+    "ko/news/when-search-visitors-stop-coming/index.html": {
+      "route": "/ko/news/when-search-visitors-stop-coming/",
+      "reviewedGitBlob": "175e124dec56da4e3788163efc8a796d4019d1b2"
+    },
+    "ko/news/when-skills-reach-ten-thousand/index.html": {
+      "route": "/ko/news/when-skills-reach-ten-thousand/",
+      "reviewedGitBlob": "09c36ea3573c97f8e31cc607630e0f85510367eb"
+    },
+    "ko/news/where-time-and-money-leak/index.html": {
+      "route": "/ko/news/where-time-and-money-leak/",
+      "reviewedGitBlob": "3499aa4daaae642d2652767967be26c559a99da0"
+    },
+    "ko/news/which-ai-for-which-job/index.html": {
+      "route": "/ko/news/which-ai-for-which-job/",
+      "reviewedGitBlob": "75a8d988deb3fe95789fb6d21e52b38def44cd4d"
+    },
+    "ko/news/who-uses-which-ai/index.html": {
+      "route": "/ko/news/who-uses-which-ai/",
+      "reviewedGitBlob": "0bfb341e30b1f153cf2d202d1b332294fd6535b5"
+    },
+    "ko/news/zero-trust-guide-and-the-off-switch/index.html": {
+      "route": "/ko/news/zero-trust-guide-and-the-off-switch/",
+      "reviewedGitBlob": "a3635b62bde63efc333dc34cc9c3b18202fcad8a"
+    },
+    "ko/products/cards/index.html": {
+      "route": "/ko/products/cards/",
+      "reviewedGitBlob": "54c5f83c239f536fcbcaab8da7cf4d3f3ccaaab5"
+    },
+    "ko/products/commerce/index.html": {
+      "route": "/ko/products/commerce/",
+      "reviewedGitBlob": "fdf8a2ffdce344a91f865c51119d6958077c0e57"
+    },
+    "ko/products/cubs/index.html": {
+      "route": "/ko/products/cubs/",
+      "reviewedGitBlob": "4be5c7d437355f907355cd089849391d75163045"
+    },
+    "ko/products/dadandme/index.html": {
+      "route": "/ko/products/dadandme/",
+      "reviewedGitBlob": "ca004a139e9689c98785542f077772dd6bf54bab"
+    },
+    "ko/products/ieum/index.html": {
+      "route": "/ko/products/ieum/",
+      "reviewedGitBlob": "bfbf0703d621ce4fc0ad72b810fb9e9e06c4984a"
+    },
+    "ko/products/lia/index.html": {
+      "route": "/ko/products/lia/",
+      "reviewedGitBlob": "71961e8cc946fdc3a422d6116b7f3c923c73d8ec"
+    },
+    "ko/products/liaselect/index.html": {
+      "route": "/ko/products/liaselect/",
+      "reviewedGitBlob": "0e7ed84288e12e16aa47d41928e5a5dfce5f3b1b"
+    },
+    "ko/products/light/index.html": {
+      "route": "/ko/products/light/",
+      "reviewedGitBlob": "0327aa6335e1d3e58ae90923960a5d8e6ceacbef"
+    },
+    "ko/products/pickmate/index.html": {
+      "route": "/ko/products/pickmate/",
+      "reviewedGitBlob": "0c87f86f3429d6363f365c559cfcdcaa3567a4a2"
+    },
+    "ko/products/safe/index.html": {
+      "route": "/ko/products/safe/",
+      "reviewedGitBlob": "ca2312ea3553626dcb9227626344a6d134a9423e"
+    },
+    "ko/products/select/index.html": {
+      "route": "/ko/products/select/",
+      "reviewedGitBlob": "3f35665341b9cdae7f0dab4f87db988f601e87e3"
+    },
+    "ko/products/talkready/index.html": {
+      "route": "/ko/products/talkready/",
+      "reviewedGitBlob": "5ac63f2d77ab45a9244c91a3b2fdd54a9df7f82d"
+    },
+    "ko/shop/index.html": {
+      "route": "/ko/shop/",
+      "reviewedGitBlob": "c15a358c64cd365e9374ef500e2200883c58384f"
+    },
+    "ko/sitemap/index.html": {
+      "route": "/ko/sitemap/",
+      "reviewedGitBlob": "1d46d5eb231c1db4ef6181266911d9c1aaa348ab"
+    },
+    "ko/sports/index.html": {
+      "route": "/ko/sports/",
+      "reviewedGitBlob": "0cf5b5b72e66ebe75f510a7c606af305d2136d72"
+    },
+    "ko/webtoon/index.html": {
+      "route": "/ko/webtoon/",
+      "reviewedGitBlob": "891516898a43718f8353ef5fe884c43e373cea21"
+    },
+    "vi/about/index.html": {
+      "route": "/vi/about/",
+      "reviewedGitBlob": "5182a22dceb7b04130c60977f2f28cde714764d0"
+    },
+    "vi/edu/index.html": {
+      "route": "/vi/edu/",
+      "reviewedGitBlob": "eae045e5b968c3a5a58157c7bf09eb49fbaa1e16"
+    },
+    "vi/entertainment/index.html": {
+      "route": "/vi/entertainment/",
+      "reviewedGitBlob": "5319c6e5ec196f7c9681bab12089e17847b5ee21"
+    },
+    "vi/products/cubs/index.html": {
+      "route": "/vi/products/cubs/",
+      "reviewedGitBlob": "60d8435b45c186b7a11835e160b9080717e041f1"
+    },
+    "vi/products/lia/index.html": {
+      "route": "/vi/products/lia/",
+      "reviewedGitBlob": "3142715e2f8147a8ea3362811280b013ad53374e"
+    },
+    "zh-cn/about/index.html": {
+      "route": "/zh-cn/about/",
+      "reviewedGitBlob": "0d032f40e92c673c0ed21409ec77e0e010f2bd91"
+    },
+    "zh-cn/edu/index.html": {
+      "route": "/zh-cn/edu/",
+      "reviewedGitBlob": "db10213438ee291e2e0f0fd3b7692c9ff72f0ed2"
+    },
+    "zh-cn/entertainment/index.html": {
+      "route": "/zh-cn/entertainment/",
+      "reviewedGitBlob": "53538dce8ad754d01c93ecabfb7ece288e4f84ba"
+    },
+    "zh-cn/products/cubs/index.html": {
+      "route": "/zh-cn/products/cubs/",
+      "reviewedGitBlob": "0ac246df6f24bb12099629cffde0f3a636310d48"
+    },
+    "zh-cn/products/lia/index.html": {
+      "route": "/zh-cn/products/lia/",
+      "reviewedGitBlob": "8bd61df9ab80b407334b4119723ce09040e0cbd4"
+    }
+  },
+  "excluded": 90,
+  "unsitemappedTrackedLanguageRoutes": 401
+}
