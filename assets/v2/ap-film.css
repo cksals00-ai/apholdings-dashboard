@@ -1,0 +1,44 @@
+/* AP Entertainment film feature: home banner (.apf) and Entertainment feature (.apf-page) */
+.apf{position:relative;isolation:isolate;overflow:hidden;background:#0a1238;color:#f3f1e8;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;scroll-margin-top:52px}
+.apf *{box-sizing:border-box}
+.apf-art{position:absolute;inset:0 auto 0 0;width:66%;z-index:-1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 64%,transparent);mask-image:linear-gradient(90deg,#000 64%,transparent)}
+.apf-art img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:30% 30%;opacity:0;animation:apf-show 21s linear infinite}
+.apf-art img:nth-child(1){opacity:1}
+.apf-art img:nth-child(2){animation-delay:7s;object-position:30% 45%}
+.apf-art img:nth-child(3){animation-delay:14s;object-position:30% 25%}
+@keyframes apf-show{0%{opacity:0;transform:scale(1.015)}5%{opacity:1}33.3%{opacity:1}38.3%{opacity:0;transform:scale(1.075)}100%{opacity:0;transform:scale(1.015)}}
+.apf-in{max-width:1240px;margin:0 auto;padding:clamp(34px,4.4vw,64px) 28px;min-height:clamp(400px,35vw,540px);display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);align-items:center}
+.apf-copy{grid-column:2;min-width:0}
+.apf .apf-kicker{margin:0 0 14px;font-size:13px;line-height:1.5;font-weight:650;letter-spacing:.09em;color:#f2cf8d}
+.apf .apf-title{margin:0;font-family:"Yeon Sung","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(40px,4.5vw,66px);line-height:1.12;letter-spacing:-.01em;color:#fff3d6;word-break:keep-all;text-wrap:balance}
+.apf .apf-title[lang=en],.apf .apf-sub[lang=en]{font-family:Milonga,Georgia,serif}
+.apf .apf-title[lang=en]{font-size:clamp(34px,3.9vw,56px);line-height:1.16}
+.apf .apf-sub{margin:10px 0 0;font-size:clamp(17px,1.6vw,22px);line-height:1.35;color:#cfd8f7}
+.apf .apf-lead{margin:18px 0 0;font-size:clamp(15px,1.3vw,18px);line-height:1.68;color:#dfe5f8;max-width:460px;word-break:keep-all}
+.apf .apf-date{margin:18px 0 0;font-size:clamp(17px,1.5vw,20px);line-height:1.45;font-weight:700;color:#ffe2a6;word-break:keep-all}
+.apf .apf-facts{margin:6px 0 0;font-size:13px;line-height:1.6;color:#bcc7ea}
+.apf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:22px}
+.apf-actions a{display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:0 20px;border-radius:999px;font-size:14px;line-height:1.4;font-weight:700;text-decoration:none;color:#1a1c3c;background:#ffdf9c}
+.apf-actions a+a{background:transparent;color:#eef1ff;box-shadow:inset 0 0 0 1px #8493cf}
+.apf-actions a:hover{text-decoration:underline;text-underline-offset:4px}
+.apf a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.apf .apf-soon{margin:14px 0 0;font-size:14px;line-height:1.55;color:#e4e9fb;word-break:keep-all}
+.apf .apf-soon strong{color:#fff}
+/* Entertainment page: framed 16:9 stage that holds the trailer */
+.apf-page .apf-in{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(26px,4vw,56px);min-height:0}
+.apf-page{background:radial-gradient(ellipse at 30% 40%,#1b2c74 0%,transparent 62%),#0a1238}
+.apf-page .apf-stage{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0a1238;box-shadow:0 0 0 1px #44549a,0 22px 60px #03082199}
+.apf-page .apf-art{width:100%;z-index:0;-webkit-mask-image:none;mask-image:none}
+.apf-page .apf-art img{object-position:50% 50%}
+.apf-page .apf-tag{position:absolute;left:14px;bottom:14px;z-index:1;margin:0;padding:8px 14px;border-radius:999px;background:#080e2ee0;color:#fff;font-size:13px;line-height:1.4;font-weight:650}
+.apf-page .apf-title{font-size:clamp(36px,3.7vw,54px)}
+.apf-page .apf-title[lang=en]{font-size:clamp(31px,3.2vw,46px)}
+@media(max-width:820px){
+.apf .apf-art{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/10;z-index:0;-webkit-mask-image:linear-gradient(#000 74%,transparent);mask-image:linear-gradient(#000 74%,transparent)}
+.apf .apf-in,.apf-page .apf-in{display:block;min-height:0;padding:6px 22px 34px}
+.apf-page .apf-in{padding-top:22px}
+.apf-page .apf-art{position:absolute;inset:0;height:100%;aspect-ratio:auto;-webkit-mask-image:none;mask-image:none}
+.apf-page .apf-copy{margin-top:22px}
+.apf .apf-lead{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){.apf-art img{animation:none}}
