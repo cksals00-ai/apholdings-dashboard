@@ -26,6 +26,11 @@ for p in ROOT.rglob('*.html'):
  if any(x in BLOCK or x.startswith('_backup') for x in rel.parts): continue
  if main and rel.parts[0] not in {'ko','en','ja','vi','fr','zh-cn','index.html','play'}: continue
  s=p.read_text(encoding='utf-8')
+ # FoodMate condition-guide privacy: neither shared Google nor AP analytics on this page.
+ if main and rel.as_posix()=='ko/products/foodmate/index.html':
+  if rel.as_posix() in deep or 'data-ap-analytics' in s:
+   raise SystemExit(f'Unexpected analytics scope or tag on privacy-exempt page: {rel}; deployment stopped')
+  continue
  if main and rel.as_posix() in HOME_ROUTES:
   existing=s.count('data-ap-analytics')
   if existing==1 and s.count(HOME_TAG)==1: continue
