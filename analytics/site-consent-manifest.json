@@ -628,7 +628,7 @@
     },
     "ko/apps/index.html": {
       "route": "/ko/apps/",
-      "reviewedGitBlob": "688ddd21989f1c3ca262e90aa720d33d00b931f0"
+      "reviewedGitBlob": "113f3d2b20862e86c15d1da1e7e47095d4bf8f20"
     },
     "ko/apps/dad-and-me/index.html": {
       "route": "/ko/apps/dad-and-me/",
@@ -1004,7 +1004,7 @@
     },
     "ko/products/pickmate/index.html": {
       "route": "/ko/products/pickmate/",
-      "reviewedGitBlob": "30164f7b1acedb9a2763d2a9d4c0b72314ae0955"
+      "reviewedGitBlob": "f34f3d8adf8b5f8eef44b5f9c03cb342be69279e"
     },
     "ko/products/safe/index.html": {
       "route": "/ko/products/safe/",
