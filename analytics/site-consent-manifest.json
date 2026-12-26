@@ -244,7 +244,7 @@
     },
     "en/entertainment/index.html": {
       "route": "/en/entertainment/",
-      "reviewedGitBlob": "f2dd61a66a46afa35fc5a0e784a89fe1186e7f9c"
+      "reviewedGitBlob": "3e78634d7af4319b6907a57176f795ca18d491da"
     },
     "en/intelligence/index.html": {
       "route": "/en/intelligence/",
@@ -628,7 +628,7 @@
     },
     "ko/apps/index.html": {
       "route": "/ko/apps/",
-      "reviewedGitBlob": "113f3d2b20862e86c15d1da1e7e47095d4bf8f20"
+      "reviewedGitBlob": "8e46c248382bbe5e268003aa7eb012efbc15d9c9"
     },
     "ko/apps/dad-and-me/index.html": {
       "route": "/ko/apps/dad-and-me/",
@@ -672,7 +672,7 @@
     },
     "ko/entertainment/index.html": {
       "route": "/ko/entertainment/",
-      "reviewedGitBlob": "791bda906a49943d99ea2e323e82d6df501fa5c9"
+      "reviewedGitBlob": "3000b36c4aae676fa4ee3501dcdc83aa445e3efe"
     },
     "ko/intelligence/index.html": {
       "route": "/ko/intelligence/",
