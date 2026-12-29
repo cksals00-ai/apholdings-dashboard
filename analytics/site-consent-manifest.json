@@ -236,7 +236,7 @@
     },
     "en/apps/index.html": {
       "route": "/en/apps/",
-      "reviewedGitBlob": "8d3d5138d39b83d3a9a18c1697e54a77d13f7643"
+      "reviewedGitBlob": "e320f6fab5fd3f7665eed5e2ba140d0001bae864"
     },
     "en/edu/index.html": {
       "route": "/en/edu/",
@@ -628,7 +628,7 @@
     },
     "ko/apps/index.html": {
       "route": "/ko/apps/",
-      "reviewedGitBlob": "8e46c248382bbe5e268003aa7eb012efbc15d9c9"
+      "reviewedGitBlob": "5213316417aff9abef22d2f600ab514f67916281"
     },
     "ko/apps/dad-and-me/index.html": {
       "route": "/ko/apps/dad-and-me/",
@@ -676,7 +676,7 @@
     },
     "ko/intelligence/index.html": {
       "route": "/ko/intelligence/",
-      "reviewedGitBlob": "57c45f9e09eb30837ab4873947f0ecf4c96c7f58"
+      "reviewedGitBlob": "e0ecfa46c58e5cbd73fe8abfae66ba6d64a4c739"
     },
     "ko/ir/index.html": {
       "route": "/ko/ir/",
@@ -988,7 +988,7 @@
     },
     "ko/products/ieum/index.html": {
       "route": "/ko/products/ieum/",
-      "reviewedGitBlob": "bfbf0703d621ce4fc0ad72b810fb9e9e06c4984a"
+      "reviewedGitBlob": "71a3d31a88f4058f0e0b5d542c61896c592f7c53"
     },
     "ko/products/lia/index.html": {
       "route": "/ko/products/lia/",
