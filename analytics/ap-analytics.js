@@ -93,13 +93,18 @@
       document.head.appendChild(script);
     }
     function choose(allow) {
-      // Save only the setting, never a visitor ID. If storage is unavailable, use on this page only.
-      try{window.localStorage.setItem(prefsKey,allow?'allow':'deny');}catch{}
-      if(allow) enable();
-      else if(started) {
-        // No consent-update ping on denial: disable this destination and restart with no tag.
-        window['ga-disable-'+id]=true; window.location.reload();
+      // Preserve the existing per-scope setting key. Never store a visitor ID.
+      const value=allow?'allow':'deny';
+      let persisted=false;
+      try{window.localStorage.setItem(prefsKey,value);persisted=window.localStorage.getItem(prefsKey)===value;}catch{}
+      if(allow) {
+        if(started) window['ga-disable-'+id]=false; else enable();
+      } else if(started) {
+        // Do not send a consent-update ping. If denial cannot be stored, a reload
+        // might restore an old grant, so keep this page disabled instead.
+        window['ga-disable-'+id]=true;
       }
+      return {value,persisted,reload:!allow && started && persisted};
     }
     const strings={
       ko:['홈페이지 이용 통계','선택 기능입니다. 허용할 때만 Google Analytics 분석 쿠키를 사용합니다.','허용','거부','자세히'],
@@ -117,9 +122,8 @@
     bar.setAttribute('aria-label',title);
     const inlineStyle='font:14px/1.5 system-ui,sans-serif;padding:12px 20px;text-align:center;background:#fff;color:#202124;border-top:1px solid #d0d5dd;box-sizing:border-box';
     const priorChoice=()=>{try{return window.localStorage.getItem(prefsKey);}catch{return null;}};
-    const setBarPlacement=(chosen)=>{
+    const placeBar=()=>{
       bar.style.cssText=inlineStyle+';position:static;margin:0;border-bottom:1px solid #d0d5dd;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px';
-      if(chosen){document.body.appendChild(bar);return;}
       const main=document.querySelector('main#main');
       const header=document.querySelector('body > header.av2-header.ap-store-nav,body > header.site-header.ap-public-nav[data-ap-nav="v1"]');
       if(main && main.parentElement===document.body && header && (header.compareDocumentPosition(main)&Node.DOCUMENT_POSITION_FOLLOWING)){
@@ -136,14 +140,61 @@
     const choiceStyle='font:inherit;min-height:44px;min-width:76px;padding:8px 14px;margin:0;border:1px solid #657080;border-radius:8px;background:#fff;color:#202124;cursor:pointer';
     yes.style.cssText=choiceStyle;
     no.style.cssText=choiceStyle;
-    yes.addEventListener('click',()=>{choose(true);setBarPlacement(true);});
-    no.addEventListener('click',()=>{choose(false);setBarPlacement(true);});
+    const labels={
+      ko:['분석 쿠키: 허용함','분석 쿠키: 거부함','바꾸기',' (이번 페이지에만 적용)'],
+      en:['Analytics cookies: allowed','Analytics cookies: declined','Change',' (this page only)'],
+      fr:['Cookies d’analyse : autorisés','Cookies d’analyse : refusés','Modifier',' (cette page uniquement)'],
+      vi:['Cookie phân tích: đã cho phép','Cookie phân tích: đã từ chối','Thay đổi',' (chỉ trên trang này)'],
+      ja:['分析 Cookie：許可済み','分析 Cookie：拒否済み','変更','（このページのみ）'],
+      'zh-cn':['分析 Cookie：已允许','分析 Cookie：已拒绝','更改','（仅本页面）']
+    };
+    const [allowedText,deniedText,changeText,temporaryText]=labels[language] || labels.ko;
     const controls=document.createElement('div');
     controls.style.cssText='display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;max-width:100%';
     text.style.cssText='display:block;max-width:100%;min-width:0';
     link.style.cssText='display:inline-flex;align-items:center;min-height:44px;padding:0 4px';
+    yes.setAttribute('data-ap-consent-choice','allow');
+    no.setAttribute('data-ap-consent-choice','deny');
     controls.append(yes,no,link);
-    bar.append(text,controls);setBarPlacement(['allow','deny'].includes(priorChoice()));
+    const prompt=document.createElement('div');
+    prompt.style.cssText='display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;max-width:100%';
+    prompt.append(text,controls);
+    const summary=document.createElement('div');
+    summary.setAttribute('data-ap-consent-summary','true');
+    summary.style.cssText='display:flex;align-items:center;justify-content:center;gap:4px 8px;flex-wrap:wrap;max-width:100%';
+    const status=document.createElement('span');
+    status.setAttribute('id','ap-analytics-choice-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');status.setAttribute('aria-atomic','true');status.style.cssText='min-width:0;max-width:100%;overflow-wrap:anywhere';
+    const change=document.createElement('button');
+    change.type='button';change.textContent=changeText;change.style.cssText=choiceStyle;
+    change.setAttribute('data-ap-consent-change','true');
+    change.setAttribute('aria-expanded','false');change.setAttribute('aria-describedby','ap-analytics-choice-status');
+    summary.append(status,change);
+    bar.append(prompt,summary);
+    let current=priorChoice();
+    if(current!=='allow' && current!=='deny') current=null;
+    let persisted=!!current;
+    function render(expanded,focusTarget){
+      prompt.hidden=!expanded;prompt.style.display=expanded?'flex':'none';
+      summary.hidden=expanded;summary.style.display=expanded?'none':'flex';
+      yes.setAttribute('aria-pressed',String(current==='allow'));
+      no.setAttribute('aria-pressed',String(current==='deny'));
+      change.setAttribute('aria-expanded',String(expanded));
+      if(!expanded && current) status.textContent=(current==='allow'?allowedText:deniedText)+(persisted?'':temporaryText);
+      if(focusTarget && typeof focusTarget.focus==='function') {
+        try{focusTarget.focus({preventScroll:true});}catch{focusTarget.focus();}
+      }
+    }
+    function applyChoice(allow){
+      const result=choose(allow);
+      current=result.value;persisted=result.persisted;
+      render(false,change);
+      // Keep the existing restart on a successfully saved withdrawal.
+      if(result.reload) window.location.reload();
+    }
+    yes.addEventListener('click',()=>applyChoice(true));
+    no.addEventListener('click',()=>applyChoice(false));
+    change.addEventListener('click',()=>render(true,current==='allow'?yes:no));
+    placeBar();render(!current);
     if(opted()) enable();
   }
 })();
